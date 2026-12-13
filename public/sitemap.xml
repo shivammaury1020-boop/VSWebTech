@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vswebtech.example.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/about</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/website-design</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/website-development</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/ecommerce-development</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/ui-ux-design</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/website-redesign</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/website-maintenance</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/business-automation</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/services/digital-consulting</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/auradental-clinic-experience</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/velvet-atelier-salon-concept</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/kora-spatial-interior-studio</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/nova-botanicals-ecommerce-demo</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/apex-kinetic-fitness-landing</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/saffron-ember-restaurant-demo</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/meridian-corporate-advisory</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/portfolio/lumina-academy-education-demo</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/healthcare-dental</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/beauty-salons</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/interior-design</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/fitness-wellness</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/restaurants-hospitality</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/real-estate</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/education</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/industries/professional-services</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/pricing</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/contact</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/privacy-policy</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://vswebtech.example.com/terms</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>
+</urlset>

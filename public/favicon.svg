@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fav-bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4D3D"/>
+      <stop offset="100%" stop-color="#0D261E"/>
+    </linearGradient>
+    <linearGradient id="fav-v" x1="11" y1="16" x2="34" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CFDAD5"/>
+    </linearGradient>
+    <linearGradient id="fav-s" x1="31" y1="16" x2="53" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2FEAE"/>
+      <stop offset="50%" stop-color="#B8F36A"/>
+      <stop offset="100%" stop-color="#7AB330"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#fav-bg)"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.75" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- 3D Extruded Shadow -->
+  <path d="M11.6 17.6H19.4L23.8 35.6L28.4 17.6H36.2L27.4 49.4H20.2L11.6 17.6Z" fill="#071712" opacity="0.65"/>
+  <!-- Metallic V -->
+  <path d="M11 16.5H18.8L23.2 34.5L27.8 16.5H35.6L26.8 48H19.6L11 16.5Z" fill="url(#fav-v)"/>
+  <!-- Shadow Seam -->
+  <path d="M50 22.8C49 20.2 45.4 19.7 41.6 19.7C36.2 19.7 33.2 22 33.2 25.5C33.2 29.4 38 30.7 42.4 32C47.2 33.5 51 35.4 51 39.4C51 43 47 44.3 41.4 44.3C36.8 44.3 33.6 43.1 32 41" stroke="#0B221B" stroke-width="9.4" stroke-linecap="round" opacity="0.65"/>
+  <!-- Embossed Lime S -->
+  <path d="M50 22.8C49 20.2 45.4 19.7 41.6 19.7C36.2 19.7 33.2 22 33.2 25.5C33.2 29.4 38 30.7 42.4 32C47.2 33.5 51 35.4 51 39.4C51 43 47 44.3 41.4 44.3C36.8 44.3 33.6 43.1 32 41" stroke="url(#fav-s)" stroke-width="6.8" stroke-linecap="round"/>
+  <path d="M49.2 21.6C48 19.6 44.8 19 41.4 19C36.5 19 33.8 20.9 33.5 24" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

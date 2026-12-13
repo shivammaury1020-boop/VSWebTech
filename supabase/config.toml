@@ -1,0 +1,4 @@
+project_id = "vs-webtech"
+
+[functions.submit-inquiry]
+verify_jwt = false
