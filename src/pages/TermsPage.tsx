@@ -12,21 +12,21 @@ export function TermsPage() {
         canonicalPath="/terms"
       />
 
-      <section className="bg-[#FFFFFF] py-16 sm:py-24">
+      <section className="bg-[#080D0B] py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Badge variant="neutral" className="mb-4">
             Legal
           </Badge>
-          <h1 className="font-display text-4xl font-extrabold text-[#151B18]">
+          <h1 className="font-display text-4xl font-extrabold text-[#F5F7F5]">
             Terms &amp; Conditions
           </h1>
-          <p className="mt-3 text-sm text-[#4B5563]">
+          <p className="mt-3 text-sm text-[#9CA3AF]">
             Effective Year: {new Date().getFullYear()} &bull; {siteConfig.brand.name}
           </p>
 
-          <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#4B5563] sm:text-base">
+          <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 1. Website Use &amp; Demo Showcases
               </h2>
               <p className="mt-2">
@@ -35,7 +35,7 @@ export function TermsPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 2. Project Proposals, Scope &amp; Pricing
               </h2>
               <p className="mt-2">
@@ -44,7 +44,7 @@ export function TermsPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 3. Domain, Hosting &amp; Third-Party Services
               </h2>
               <p className="mt-2">
@@ -53,7 +53,7 @@ export function TermsPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 4. Intellectual Property
               </h2>
               <p className="mt-2">

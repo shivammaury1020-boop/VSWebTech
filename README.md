@@ -1,22 +1,18 @@
-# VS WebTech — Digital Agency Platform
+# VS WebTech — Digital Agency Website
 
-A full-stack, dark-futuristic digital agency platform for **VS WebTech**, built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, Lucide Icons, and Supabase (PostgreSQL + Row Level Security + Edge Functions).
+A modern, conversion-focused **frontend-only** digital agency website for **VS WebTech**, built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, and Lucide Icons.
 
 ## Features Implemented
 
-- **12 Public Routes & Dynamic Templates**:
-  - `/` — 14-section conversion-focused homepage with interactive 3D-inspired hero visual, 10 services, filterable concept/demo portfolio, 8 industries, 6-step process, tech stack, configurable stats (hidden until verified), placeholder-labeled testimonials carousel, pricing preview, 8-question accessible FAQ accordion, and CTA.
+- **Public Pages & Dynamic Templates**:
+  - `/` — Editorial studio hero with multi-layer parallax, technology trust strip, 6 core service cards, filterable portfolio gallery, why-choose-us section, verified testimonials/standards showcase, 3D interactive pricing cards, FAQ accordion, direct contact cards, and CTA banner.
   - `/about` — Agency story, mission, vision, values, approach, and configurable founder section.
-  - `/services` & `/services/:slug` — Detailed specifications for all 10 capabilities.
-  - `/portfolio` & `/portfolio/:slug` — Filterable + searchable showcase with desktop/mobile device previews (strictly badged `Concept Project` / `Demo Project`).
-  - `/industries` & `/industries/:slug` — Tailored industry blueprints across Healthcare & Dental, Beauty & Salons, Interior Design, Fitness & Wellness, Restaurants & Hospitality, Real Estate, Education, and Professional Services.
-  - `/pricing` — Starter, Business, and Premium plans (`Request a Quote` configurable), comparison table, add-ons, and clear domain/hosting/maintenance/tax disclosures.
-  - `/contact` — Validated lead generation form with honeypot spam check, client rate-limit cooldown, Supabase storage, Resend email notification via Edge Function, and WhatsApp follow-up.
+  - `/services` & `/services/:slug` — 42 digital services across 5 categories (`Website Design & Development`, `Google Business Profile`, `SEO Services`, `Website Maintenance & Other Services`, `Social Media & Digital Marketing`) with interactive 3D cards and detail views.
+  - `/portfolio` & `/portfolio/:slug` — Filterable and searchable showcase with desktop/mobile device previews (explicitly badged `DEMO PROJECT`).
+  - `/industries` & `/industries/:slug` — Tailored industry pages across Healthcare & Dental, Beauty & Salons, Interior Design, Fitness & Wellness, Restaurants & Hospitality, Real Estate, Education, and Professional Services.
+  - `/pricing` — Basic (`₹10,000`), Premium (`₹15,000`), and Advanced (`₹25,000`) packages with feature comparison table, optional add-ons, and domain/hosting disclosures.
+  - `/contact` — Validated inquiry form with honeypot spam check and direct WhatsApp Click-to-Chat routing (`+91 7982765604`).
   - `/privacy-policy`, `/terms`, and `*` custom 404 page.
-- **Security & Honesty**:
-  - No fabricated client names, reviews, phone numbers, email addresses, or statistics.
-  - Zero privileged secrets in frontend code (`VITE_SUPABASE_ANON_KEY` only).
-  - PostgreSQL Row Level Security isolating `inquiries` from public reads.
 - **SEO & Accessibility**:
   - Per-page title, meta description, canonical link, Open Graph, Twitter Card, JSON-LD (`Organization`, `Service`, `BreadcrumbList`), `public/sitemap.xml`, and `public/robots.txt`.
   - Keyboard focus indicators, ARIA controls on accordions/drawers/modals, and `MotionConfig reducedMotion="user"`.
@@ -43,4 +39,4 @@ A full-stack, dark-futuristic digital agency platform for **VS WebTech**, built 
    npm run build
    ```
 
-See [DEPLOYMENT.md](./DEPLOYMENT.md) for Supabase database setup, Edge Function secrets, Resend email configuration, and Vercel production deployment.
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for environment variables and Vercel static production deployment.

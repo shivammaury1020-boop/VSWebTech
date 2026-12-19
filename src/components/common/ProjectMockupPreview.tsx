@@ -16,12 +16,12 @@ export function ProjectMockupPreview({
     return (
       <div
         className={cn(
-          'mx-auto w-full max-w-[290px] rounded-[2.2rem] border-4 border-[#171C1B] bg-[#171C1B] p-2.5 shadow-card',
+          'mx-auto w-full max-w-[290px] rounded-[2.2rem] border-4 border-[#1F2E28] bg-[#080D0B] p-2.5 shadow-card',
           className,
         )}
       >
-        <div className="mx-auto mb-2.5 h-1.5 w-14 rounded-full bg-[#4B5563]/60" />
-        <div className="overflow-hidden rounded-[1.5rem] bg-[#FFFFFF]">
+        <div className="mx-auto mb-2.5 h-1.5 w-14 rounded-full bg-white/20" />
+        <div className="overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#0D1713]">
           <img
             src={project.imageUrl}
             alt={project.imageAlt}
@@ -29,26 +29,26 @@ export function ProjectMockupPreview({
             className="aspect-[16/10] w-full object-cover"
           />
           <div className="p-4">
-            <span className="inline-block rounded-full bg-[#F5F6F2] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#153D30]">
+            <span className="inline-block rounded-full border border-[#20C997]/30 bg-[#10251D] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#20C997]">
               {project.category}
             </span>
-            <h4 className="mt-2 font-display text-sm font-bold text-[#151B18]">
+            <h4 className="mt-2 font-display text-sm font-bold text-[#F5F7F5]">
               {project.mockupMeta.headline}
             </h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#4B5563]">
+            <p className="mt-1.5 text-xs leading-relaxed text-[#9CA3AF]">
               {project.mockupMeta.subheadline}
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">
               {project.mockupMeta.highlights.map((item) => (
                 <span
                   key={item}
-                  className="rounded-md border border-[#E5E9E3] bg-[#F5F6F2] px-2 py-1 text-[10px] font-medium text-[#151B18]"
+                  className="rounded-md border border-white/10 bg-white/[0.04] px-2 py-1 text-[10px] font-medium text-[#F5F7F5]/90"
                 >
                   {item}
                 </span>
               ))}
             </div>
-            <div className="mt-4 rounded-lg bg-[#153D30] px-3 py-2 text-center text-xs font-semibold text-[#FFFFFF]">
+            <div className="mt-4 rounded-lg bg-[#B7FF45] px-3 py-2 text-center text-xs font-semibold text-[#080D0B]">
               {project.mockupMeta.ctaLabel}
             </div>
           </div>
@@ -60,7 +60,7 @@ export function ProjectMockupPreview({
   return (
     <div
       className={cn(
-        'relative overflow-hidden rounded-xl border border-[#E5E9E3] bg-[#F5F6F2]',
+        'relative overflow-hidden rounded-xl border border-white/10 bg-[#080D0B]',
         className,
       )}
     >
@@ -73,7 +73,7 @@ export function ProjectMockupPreview({
           mode === 'desktop' ? 'aspect-[16/9]' : 'aspect-[16/10]',
         )}
       />
-      <span className="absolute left-3 top-3 rounded-full bg-[#102D24]/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#B8F36A] backdrop-blur-sm">
+      <span className="absolute left-3 top-3 rounded-full border border-[#B7FF45]/40 bg-[#080D0B]/85 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#B7FF45] backdrop-blur-md">
         {project.projectType === 'concept' || project.projectType === 'demo'
           ? 'DEMO PROJECT'
           : 'CLIENT PROJECT'}

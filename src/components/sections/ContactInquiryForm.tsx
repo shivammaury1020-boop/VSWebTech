@@ -141,8 +141,8 @@ export function ContactInquiryForm({
       budget: matchedTier ? matchedTier.defaultBudget : prev.budget,
       projectDescription:
         matchedTier &&
-        (!prev.projectDescription.trim() ||
-          prev.projectDescription.startsWith('Interested in the '))
+          (!prev.projectDescription.trim() ||
+            prev.projectDescription.startsWith('Interested in the '))
           ? `Interested in the ${matchedTier.name} (${matchedTier.price}) package. Please share next steps and project details.`
           : prev.projectDescription,
     }));
@@ -185,7 +185,7 @@ export function ContactInquiryForm({
         setErrors({});
       } else {
         trackEvent('inquiry_submit_error', {
-          reason: result.unconfigured ? 'unconfigured' : 'failed',
+          reason: result.rateLimited ? 'rate_limited' : 'failed',
         });
       }
     } finally {
@@ -204,23 +204,23 @@ export function ContactInquiryForm({
   });
 
   const inputBaseClass =
-    'mt-1.5 w-full rounded-lg border border-[#E5E9E3] bg-[#FFFFFF] px-4 py-3 text-sm text-[#151B18] placeholder-[#4B5563]/60 transition-colors focus:border-[#153D30] focus:outline-none';
+    'mt-1.5 w-full rounded-xl border border-white/15 bg-[#080D0B]/80 px-4 py-3 text-sm text-[#F5F7F5] placeholder-[#9CA3AF]/60 transition-colors focus:border-[#B7FF45] focus:outline-none';
 
   return (
-    <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-6 shadow-card sm:p-8 lg:p-10">
+    <div className="glass-panel rounded-2xl p-6 sm:p-8 lg:p-10">
       {submissionResult?.ok ? (
         <div
           role="status"
           aria-live="polite"
-          className="rounded-xl border border-[#153D30]/25 bg-[#F5F7F3] p-6 sm:p-8"
+          className="rounded-xl border border-[#B7FF45]/35 bg-[#10251D]/70 p-6 sm:p-8"
         >
           <div className="flex items-start gap-3">
-            <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#153D30]" aria-hidden="true" />
+            <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#B7FF45]" aria-hidden="true" />
             <div>
-              <h3 className="font-display text-xl font-bold text-[#151B18]">
-                Inquiry Received
+              <h3 className="font-display text-xl font-bold text-[#F5F7F5]">
+                Inquiry Ready on WhatsApp
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
+              <p className="mt-2 text-sm leading-relaxed text-[#9CA3AF]">
                 {submissionResult.message}
               </p>
 
@@ -228,8 +228,8 @@ export function ContactInquiryForm({
                 <WhatsAppAction
                   variant="primary"
                   size="md"
-                  label="Follow Up on WhatsApp"
-                  message={whatsAppSummary}
+                  label="Open WhatsApp Chat"
+                  message={submissionResult.whatsappMessage || whatsAppSummary}
                 />
                 <Button
                   type="button"
@@ -260,9 +260,9 @@ export function ContactInquiryForm({
           </div>
 
           {/* Selected Package & Service Context Banner */}
-          <div className="space-y-3 rounded-xl border border-[#153D30]/20 bg-[#F5F7F3] p-4 sm:p-5">
+          <div className="space-y-3 rounded-xl border border-[#20C997]/25 bg-[#10251D]/45 p-4 sm:p-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2 text-[#153D30]">
+              <div className="flex items-center gap-2 text-[#B7FF45]">
                 <PackageCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <label
                   htmlFor="selectedPackage"
@@ -272,7 +272,7 @@ export function ContactInquiryForm({
                 </label>
               </div>
               {form.selectedPackage && form.selectedPackage !== 'Custom / Not Decided' && (
-                <span className="rounded-full bg-[#B8F36A] px-2.5 py-0.5 text-[11px] font-bold text-[#151B18]">
+                <span className="rounded-full bg-[#B7FF45] px-2.5 py-0.5 text-[11px] font-bold text-[#080D0B]">
                   {form.selectedPackage}
                 </span>
               )}
@@ -283,7 +283,7 @@ export function ContactInquiryForm({
               name="selectedPackage"
               value={form.selectedPackage ?? ''}
               onChange={(e) => handlePackageChange(e.target.value)}
-              className="w-full rounded-lg border border-[#E5E9E3] bg-[#FFFFFF] px-4 py-2.5 text-sm font-medium text-[#151B18] focus:border-[#153D30] focus:outline-none"
+              className="w-full rounded-xl border border-white/15 bg-[#080D0B]/85 px-4 py-2.5 text-sm font-medium text-[#F5F7F5] focus:border-[#B7FF45] focus:outline-none"
             >
               <option value="">Select a website package (optional)</option>
               {PACKAGE_OPTIONS.map((pkg) => (
@@ -294,15 +294,15 @@ export function ContactInquiryForm({
             </select>
 
             {(form.serviceCategory || (form.source && form.source !== 'contact-page')) && (
-              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-[#4B5563]">
+              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-[#9CA3AF]">
                 {form.serviceCategory && (
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E5E9E3] bg-[#FFFFFF] px-3 py-1 font-semibold text-[#153D30]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-[#B7FF45]/25 bg-[#080D0B]/70 px-3 py-1 font-semibold text-[#B7FF45]">
                     <Layers className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>Category: {form.serviceCategory}</span>
                   </span>
                 )}
                 {form.source && form.source !== 'contact-page' && (
-                  <span className="rounded-full border border-[#E5E9E3] bg-[#FFFFFF] px-3 py-1 font-medium text-[#4B5563]">
+                  <span className="rounded-full border border-white/10 bg-[#080D0B]/70 px-3 py-1 font-medium text-[#9CA3AF]">
                     Source: {form.source}
                   </span>
                 )}
@@ -332,8 +332,8 @@ export function ContactInquiryForm({
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="fullName" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Full Name <span className="text-[#153D30]">*</span>
+              <label htmlFor="fullName" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Full Name <span className="text-[#B7FF45]">*</span>
               </label>
               <input
                 id="fullName"
@@ -356,8 +356,8 @@ export function ContactInquiryForm({
             </div>
 
             <div>
-              <label htmlFor="businessName" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Business Name <span className="text-[#153D30]">*</span>
+              <label htmlFor="businessName" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Business Name <span className="text-[#B7FF45]">*</span>
               </label>
               <input
                 id="businessName"
@@ -382,8 +382,8 @@ export function ContactInquiryForm({
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="email" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Email <span className="text-[#153D30]">*</span>
+              <label htmlFor="email" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Email <span className="text-[#B7FF45]">*</span>
               </label>
               <input
                 id="email"
@@ -406,8 +406,8 @@ export function ContactInquiryForm({
             </div>
 
             <div>
-              <label htmlFor="phone" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                WhatsApp / Phone Number <span className="text-[#153D30]">*</span>
+              <label htmlFor="phone" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                WhatsApp / Phone Number <span className="text-[#B7FF45]">*</span>
               </label>
               <input
                 id="phone"
@@ -432,8 +432,8 @@ export function ContactInquiryForm({
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="service" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Required Service <span className="text-[#153D30]">*</span>
+              <label htmlFor="service" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Required Service <span className="text-[#B7FF45]">*</span>
               </label>
               <select
                 id="service"
@@ -471,8 +471,8 @@ export function ContactInquiryForm({
             </div>
 
             <div>
-              <label htmlFor="industry" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Industry <span className="text-[#153D30]">*</span>
+              <label htmlFor="industry" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Industry <span className="text-[#B7FF45]">*</span>
               </label>
               <select
                 id="industry"
@@ -501,8 +501,8 @@ export function ContactInquiryForm({
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
-              <label htmlFor="budget" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Estimated Budget <span className="text-[#153D30]">*</span>
+              <label htmlFor="budget" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Estimated Budget <span className="text-[#B7FF45]">*</span>
               </label>
               <select
                 id="budget"
@@ -529,8 +529,8 @@ export function ContactInquiryForm({
             </div>
 
             <div>
-              <label htmlFor="timeline" className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]">
-                Project Timeline <span className="text-[#153D30]">*</span>
+              <label htmlFor="timeline" className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]">
+                Project Timeline <span className="text-[#B7FF45]">*</span>
               </label>
               <select
                 id="timeline"
@@ -560,9 +560,9 @@ export function ContactInquiryForm({
           <div>
             <label
               htmlFor="projectDescription"
-              className="block text-xs font-semibold uppercase tracking-wider text-[#4B5563]"
+              className="block text-xs font-semibold uppercase tracking-wider text-[#9CA3AF]"
             >
-              Project Details <span className="text-[#153D30]">*</span>
+              Project Details <span className="text-[#B7FF45]">*</span>
             </label>
             <textarea
               id="projectDescription"
@@ -584,7 +584,7 @@ export function ContactInquiryForm({
           </div>
 
           <div>
-            <label className="flex cursor-pointer items-start gap-3 text-sm text-[#4B5563]">
+            <label className="flex cursor-pointer items-start gap-3 text-sm text-[#9CA3AF]">
               <input
                 id="consent"
                 name="consent"
@@ -593,18 +593,18 @@ export function ContactInquiryForm({
                 onChange={(e) => updateField('consent', e.target.checked)}
                 aria-invalid={Boolean(errors.consent)}
                 aria-describedby={errors.consent ? 'consent-error' : undefined}
-                className="mt-1 h-4 w-4 rounded border-[#E5E9E3] accent-[#153D30]"
+                className="mt-1 h-4 w-4 rounded border-white/20 bg-[#080D0B] accent-[#B7FF45]"
               />
               <span>
                 I consent to VS WebTech storing my inquiry details to respond regarding this project in accordance with the{' '}
-                <Link to="/privacy-policy" className="font-medium text-[#153D30] underline hover:text-[#102D24]">
+                <Link to="/privacy-policy" className="font-medium text-[#B7FF45] underline hover:text-[#c8ff6f]">
                   Privacy Policy
                 </Link>
                 .
               </span>
             </label>
             {errors.consent && (
-              <p id="consent-error" className="mt-1.5 text-xs text-rose-600">
+              <p id="consent-error" className="mt-1.5 text-xs text-rose-400">
                 {errors.consent}
               </p>
             )}

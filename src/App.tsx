@@ -44,10 +44,10 @@ const NotFoundPage = lazy(() =>
 
 function RouteLoadingFallback() {
   return (
-    <div className="flex min-h-[60vh] items-center justify-center bg-[#FFFFFF] px-4">
-      <div className="flex items-center gap-3 rounded-xl border border-[#E5E9E3] bg-[#F5F6F2] px-5 py-3 text-sm font-medium text-[#151B18]">
-        <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-[#153D30]" />
-        <span>Loading page...</span>
+    <div className="flex min-h-[60vh] items-center justify-center bg-[#080D0B] px-4">
+      <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#10251D]/60 px-5 py-3 text-sm font-medium text-[#F5F7F5] backdrop-blur-md">
+        <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-[#B7FF45] shadow-[0_0_10px_#B7FF45]" />
+        <span>Loading experience...</span>
       </div>
     </div>
   );

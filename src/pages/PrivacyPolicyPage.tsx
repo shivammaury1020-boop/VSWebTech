@@ -12,19 +12,19 @@ export function PrivacyPolicyPage() {
         canonicalPath="/privacy-policy"
       />
 
-      <section className="bg-[#FFFFFF] py-16 sm:py-24">
+      <section className="bg-[#080D0B] py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Badge variant="neutral" className="mb-4">
             Legal
           </Badge>
-          <h1 className="font-display text-4xl font-extrabold text-[#151B18]">Privacy Policy</h1>
-          <p className="mt-3 text-sm text-[#4B5563]">
+          <h1 className="font-display text-4xl font-extrabold text-[#F5F7F5]">Privacy Policy</h1>
+          <p className="mt-3 text-sm text-[#9CA3AF]">
             Effective Year: {new Date().getFullYear()} &bull; {siteConfig.brand.name}
           </p>
 
-          <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#4B5563] sm:text-base">
+          <div className="mt-10 space-y-8 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 1. Information We Collect
               </h2>
               <p className="mt-2">
@@ -33,7 +33,7 @@ export function PrivacyPolicyPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 2. How We Use Your Information
               </h2>
               <p className="mt-2">
@@ -42,16 +42,16 @@ export function PrivacyPolicyPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 3. Data Storage &amp; Security
               </h2>
               <p className="mt-2">
-                Inquiry submissions are transmitted over HTTPS and stored in a Row Level Security (RLS) protected PostgreSQL database hosted via Supabase. Public visitors cannot read submitted inquiries. Transactional email notifications are processed server-side without exposing API keys in client code.
+                Inquiry submissions are formatted directly in your browser and routed via WhatsApp to our official business number. We do not store or expose your inquiry data in a public database.
               </p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 4. Analytics &amp; Third-Party Links
               </h2>
               <p className="mt-2">

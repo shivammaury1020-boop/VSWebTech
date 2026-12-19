@@ -75,38 +75,38 @@ export function ServiceDetailPage() {
           structuredData={catalogSchema}
         />
 
-        <section className="bg-[#102D24] py-12 text-[#FFFFFF] sm:py-16">
+        <section className="bg-[#080D0B] border-b border-white/10 py-12 text-[#FFFFFF] sm:py-16">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-white/75">
-              <Link to="/" className="hover:text-[#B8F36A]">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs text-[#9CA3AF]">
+              <Link to="/" className="hover:text-[#B7FF45]">
                 Home
               </Link>
               <span>/</span>
-              <Link to="/services" className="hover:text-[#B8F36A]">
+              <Link to="/services" className="hover:text-[#B7FF45]">
                 Services
               </Link>
               <span>/</span>
-              <span className="text-[#B8F36A]">{catalogService.title}</span>
+              <span className="text-[#B7FF45]">{catalogService.title}</span>
             </nav>
 
             <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-5xl">
               {catalogService.title}
             </h1>
-            <p className="mt-3 max-w-2xl text-base text-white/80">
+            <p className="mt-3 max-w-2xl text-base text-[#9CA3AF]">
               {catalogService.shortDescription}
             </p>
           </div>
         </section>
 
-        <section className="bg-[#FFFFFF] py-14 sm:py-16">
+        <section className="bg-[#080D0B] py-14 sm:py-16">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-6 shadow-card sm:p-10">
+            <div className="rounded-2xl border border-white/10 bg-[#080D0B] p-6 shadow-card sm:p-10">
               <ServiceDetails service={catalogService} mode="page" />
             </div>
 
             {relatedInCategory.length > 0 && (
-              <div className="mt-12 border-t border-[#E5E9E3] pt-8">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#153D30]">
+              <div className="mt-12 border-t border-white/10 pt-8">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#B7FF45]">
                   More in {catalogService.categoryTitle}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2.5">
@@ -114,7 +114,7 @@ export function ServiceDetailPage() {
                     <Link
                       key={rel.slug}
                       to={`/services/${rel.slug}`}
-                      className="rounded-lg border border-[#E5E9E3] bg-[#F5F7F3] px-3.5 py-2 text-xs font-semibold text-[#151B18] transition-colors hover:border-[#153D30]/40 hover:text-[#153D30]"
+                      className="rounded-lg border border-white/10 bg-[#0A120F] px-3.5 py-2 text-xs font-semibold text-[#F5F7F5] transition-colors hover:border-[#153D30]/40 hover:text-[#B7FF45]"
                     >
                       {rel.title}
                     </Link>
@@ -176,21 +176,21 @@ export function ServiceDetailPage() {
         structuredData={serviceSchema}
       />
 
-      <section className="bg-[#102D24] py-14 text-[#FFFFFF] sm:py-20">
+      <section className="bg-[#080D0B] border-b border-white/10 py-14 text-[#FFFFFF] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             to="/services"
-            className="inline-flex items-center gap-2 text-xs font-medium text-white/75 hover:text-[#B8F36A]"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[#9CA3AF] hover:text-[#B7FF45]"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Back to All Services</span>
           </Link>
 
           <div className="mt-6 flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#153D30] text-[#B8F36A]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#10251D] text-[#B7FF45]">
               <IconResolver name={service.iconName} className="h-6 w-6" aria-hidden="true" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#B8F36A]">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#B7FF45]">
               Service Details
             </span>
           </div>
@@ -198,7 +198,7 @@ export function ServiceDetailPage() {
           <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-5xl">
             {service.title}
           </h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#9CA3AF] sm:text-lg">
             {service.description}
           </p>
 
@@ -221,45 +221,45 @@ export function ServiceDetailPage() {
         </div>
       </section>
 
-      <section className="bg-[#FFFFFF] py-16 sm:py-20">
+      <section className="bg-[#080D0B] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-7 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">Key Benefits</h2>
+          <div className="rounded-2xl border border-white/10 bg-[#080D0B] p-7 shadow-card">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">Key Benefits</h2>
             <ul className="mt-4 space-y-3">
               {service.benefits.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-7 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">Included Features</h2>
+          <div className="rounded-2xl border border-white/10 bg-[#080D0B] p-7 shadow-card">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">Included Features</h2>
             <ul className="mt-4 space-y-3">
               {service.features.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#F5F7F3] p-7">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">Business Use Cases</h2>
+          <div className="rounded-2xl border border-white/10 bg-[#0A120F] p-7">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">Business Use Cases</h2>
             <ul className="mt-4 space-y-3">
               {service.useCases.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
 
-            <div className="mt-6 border-t border-[#E5E9E3] pt-4">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#153D30]">
+            <div className="mt-6 border-t border-white/10 pt-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#B7FF45]">
                 Relevant Industries
               </p>
               <div className="mt-2.5 flex flex-wrap gap-2">
@@ -274,22 +274,22 @@ export function ServiceDetailPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#E5E9E3] bg-[#F5F7F3] py-16 sm:py-20">
+      <section className="border-y border-white/10 bg-[#0A120F] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-2xl font-bold text-[#151B18] sm:text-3xl">
+          <h2 className="font-display text-2xl font-bold text-[#F5F7F5] sm:text-3xl">
             How We Deliver {service.title}
           </h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {service.processSteps.map((step, idx) => (
               <div
                 key={step.title}
-                className="rounded-xl border border-[#E5E9E3] bg-[#FFFFFF] p-6 shadow-card"
+                className="rounded-xl border border-white/10 bg-[#080D0B] p-6 shadow-card"
               >
-                <span className="text-xs font-bold text-[#153D30]">STEP 0{idx + 1}</span>
-                <h3 className="mt-2 font-display text-lg font-bold text-[#151B18]">
+                <span className="text-xs font-bold text-[#B7FF45]">STEP 0{idx + 1}</span>
+                <h3 className="mt-2 font-display text-lg font-bold text-[#F5F7F5]">
                   {step.title}
                 </h3>
-                <p className="mt-2 text-sm text-[#4B5563]">{step.detail}</p>
+                <p className="mt-2 text-sm text-[#9CA3AF]">{step.detail}</p>
               </div>
             ))}
           </div>
@@ -297,9 +297,9 @@ export function ServiceDetailPage() {
       </section>
 
       {service.faqs.length > 0 && (
-        <section className="bg-[#FFFFFF] py-16 sm:py-20">
+        <section className="bg-[#080D0B] py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="font-display text-2xl font-bold text-[#151B18] sm:text-3xl">
+            <h2 className="font-display text-2xl font-bold text-[#F5F7F5] sm:text-3xl">
               Questions About {service.shortTitle}
             </h2>
             <Accordion items={service.faqs} className="mt-6" />
@@ -307,9 +307,9 @@ export function ServiceDetailPage() {
         </section>
       )}
 
-      <section className="border-t border-[#E5E9E3] bg-[#FFFFFF] py-10">
+      <section className="border-t border-white/10 bg-[#080D0B] py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
             Explore Core Capabilities
           </p>
           <div className="mt-4 flex flex-wrap gap-2.5">
@@ -317,7 +317,7 @@ export function ServiceDetailPage() {
               <Link
                 key={other.slug}
                 to={`/services/${other.slug}`}
-                className="rounded-lg border border-[#E5E9E3] bg-[#F5F7F3] px-3.5 py-2 text-xs font-semibold text-[#151B18] hover:border-[#153D30]/40 hover:text-[#153D30]"
+                className="rounded-lg border border-white/10 bg-[#0A120F] px-3.5 py-2 text-xs font-semibold text-[#F5F7F5] hover:border-[#153D30]/40 hover:text-[#B7FF45]"
               >
                 {other.title}
               </Link>

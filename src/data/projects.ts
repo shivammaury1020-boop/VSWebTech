@@ -1,14 +1,13 @@
 import type { ProjectCategory, ProjectItem } from '@/types';
 
-export const PROJECT_CATEGORIES: readonly ('All' | ProjectCategory)[] = [
-  'All',
-  'Business',
-  'E-commerce',
-  'Education',
+export const PROJECT_CATEGORIES: readonly ('All Projects' | ProjectCategory)[] = [
+  'All Projects',
   'Healthcare',
-  'Food',
-  'Real Estate',
   'Beauty & Lifestyle',
+  'E-commerce',
+  'Food & Beverage',
+  'Business',
+  'Real Estate',
 ] as const;
 
 /**
@@ -18,6 +17,276 @@ export const PROJECT_CATEGORIES: readonly ('All' | ProjectCategory)[] = [
  */
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'demo-aura-majesty-studio',
+    slug: 'aura-majesty-studio',
+    title: 'Aura Majesty Studio',
+    subtitle: 'Premium Unisex Salon',
+    category: 'Beauty & Lifestyle',
+    industry: 'Beauty & Lifestyle – Premium Unisex Salon',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-aura-majesty.png',
+    imageAlt: 'Desktop preview of Aura Majesty Studio premium unisex salon website',
+    shortOverview:
+      'Premium salon website featuring hair, beauty, grooming services, transformations and appointment booking.',
+    description:
+      'A luxury unisex salon demo website designed for Aura Majesty Studio, showcasing curated hair styling, skin treatments, grooming services, before-and-after transformations, and seamless appointment booking.',
+    objective:
+      'Present high-end salon services and transformation galleries with an intuitive booking journey on both desktop and mobile devices.',
+    designApproach:
+      'Refined editorial typography, structured service categories, visual transformation highlights, and conversion-focused appointment CTAs.',
+    keyFeatures: [
+      'Hair, beauty, and unisex grooming service showcase',
+      'Client transformation & styling lookbook sections',
+      'Streamlined appointment booking flow',
+      'Responsive mobile-first layout for social traffic',
+    ],
+    techStack: ['React', 'Tailwind CSS', 'Responsive UI', 'Vercel'],
+    outcomeVerified: false,
+    demoUrl: 'https://aura-123.vercel.app/',
+    mockupMeta: {
+      domain: 'aura-123.vercel.app',
+      headline: 'Hair, Beauty & Unisex Grooming Crafted to Perfection',
+      subheadline:
+        'Explore signature hair, skin, and grooming rituals and reserve your appointment online.',
+      ctaLabel: 'Book Appointment',
+      highlights: ['Unisex Salon', 'Transformations', 'Online Booking'],
+    },
+    gallery: [
+      {
+        label: 'Live Desktop Preview',
+        caption: 'Full-width editorial hero and service navigation.',
+        imageUrl: '/images/demo-aura-majesty.png',
+      },
+    ],
+  },
+  {
+    id: 'demo-o-dryfruito',
+    slug: 'o-dryfruito',
+    title: 'O DRYFRUITO',
+    subtitle: 'Luxury Dry Fruits & Gifting Storefront',
+    category: 'E-commerce',
+    industry: 'E-commerce – Food & Gifting',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-o-dryfruito.png',
+    imageAlt: 'Desktop preview of O DRYFRUITO luxury dry fruits and gifting e-commerce website',
+    shortOverview:
+      'Luxury dry fruits and gifting storefront featuring curated collections, product cards and shopping experience.',
+    description:
+      'An e-commerce demo storefront for O DRYFRUITO, crafted to showcase premium dry fruits, festive gift hampers, curated product collections, and an intuitive shopping experience.',
+    objective:
+      'Deliver a high-trust online gifting storefront with clear product presentation and effortless collection browsing.',
+    designApproach:
+      'Rich product cards, structured gifting categories, crisp visual hierarchy, and mobile-friendly shopping flows.',
+    keyFeatures: [
+      'Curated dry fruit & festive gifting collections',
+      'Interactive product cards and collection browsing',
+      'Mobile-optimized storefront navigation',
+      'Direct order & gifting inquiry integration',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
+    outcomeVerified: false,
+    demoUrl: 'https://tiny-dusk-0d5a21.netlify.app/',
+    mockupMeta: {
+      domain: 'tiny-dusk-0d5a21.netlify.app',
+      headline: 'Curated Dry Fruits & Luxury Festive Gifting',
+      subheadline:
+        'Discover handpicked dry fruit assortments and signature gift boxes crafted for every occasion.',
+      ctaLabel: 'Shop Collections',
+      highlights: ['Curated Gifting', 'Product Cards', 'Mobile Storefront'],
+    },
+    gallery: [
+      {
+        label: 'Live Storefront Preview',
+        caption: 'Luxury gifting showcase and product merchandising.',
+        imageUrl: '/images/demo-o-dryfruito.png',
+      },
+    ],
+  },
+  {
+    id: 'demo-the-bake-house',
+    slug: 'the-bake-house',
+    title: 'The Bake House',
+    subtitle: 'Artisan Bakery & Cake Shop',
+    category: 'Food & Beverage',
+    industry: 'Food & Beverage – Bakery & Cake Shop',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-the-bake-house.png',
+    imageAlt: 'Desktop preview of The Bake House artisan bakery and cake shop website',
+    shortOverview:
+      'Premium artisan bakery website featuring handcrafted cakes, brownies, cookies, chocolates and custom cake enquiries.',
+    description:
+      'A warm, appetizing artisan bakery demo website for The Bake House, highlighting handcrafted celebration cakes, brownies, cookies, artisanal chocolates, and custom cake inquiry workflows.',
+    objective:
+      'Showcase freshly baked collections visually while making custom cake and celebration orders effortless.',
+    designApproach:
+      'Appetizing product showcases, categorized bakery menus, custom order highlights, and responsive mobile browsing.',
+    keyFeatures: [
+      'Handcrafted cakes, brownies, cookies & chocolates showcase',
+      'Custom celebration cake enquiry workflow',
+      'Category-organized bakery menu presentation',
+      'Mobile-friendly browsing and direct contact actions',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
+    outcomeVerified: false,
+    demoUrl: 'https://wondrous-gingersnap-35c437.netlify.app/',
+    mockupMeta: {
+      domain: 'wondrous-gingersnap-35c437.netlify.app',
+      headline: 'Handcrafted Cakes, Brownies & Artisanal Bakes',
+      subheadline:
+        'Explore freshly baked treats and send custom cake enquiries for your special celebrations.',
+      ctaLabel: 'Enquire Custom Cake',
+      highlights: ['Artisan Cakes', 'Brownies & Cookies', 'Custom Orders'],
+    },
+    gallery: [
+      {
+        label: 'Live Bakery Preview',
+        caption: 'Warm artisan bakery layout with signature product highlights.',
+        imageUrl: '/images/demo-the-bake-house.png',
+      },
+    ],
+  },
+  {
+    id: 'demo-mahi-interior',
+    slug: 'mahi-interior',
+    title: 'Mahi Interior',
+    subtitle: 'Interior Design & Architecture',
+    category: 'Business',
+    industry: 'Business – Interior Design & Architecture',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-mahi-interior.png',
+    imageAlt: 'Desktop preview of Mahi Interior design and architecture website',
+    shortOverview:
+      'Premium interior architecture website featuring residential interiors, 3D visualizations, project galleries and consultation enquiries.',
+    description:
+      'A refined interior architecture demo website for Mahi Interior, presenting bespoke residential interiors, 3D spatial visualizations, curated project galleries, and consultation booking inquiries.',
+    objective:
+      'Highlight architectural craftsmanship and 3D design capabilities while capturing qualified residential and commercial consultation leads.',
+    designApproach:
+      'Spacious gallery layouts, architectural typography, structured service sections, and clear consultation CTAs.',
+    keyFeatures: [
+      'Residential interiors & 3D visualization showcase',
+      'Curated interior design project galleries',
+      'Consultation enquiry & project brief flow',
+      'Responsive desktop and mobile portfolio experience',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
+    outcomeVerified: false,
+    demoUrl: 'https://boisterous-taffy-6302ad.netlify.app/',
+    mockupMeta: {
+      domain: 'boisterous-taffy-6302ad.netlify.app',
+      headline: 'Bespoke Residential Interiors & 3D Visualizations',
+      subheadline:
+        'Explore thoughtfully crafted living spaces and book a design consultation.',
+      ctaLabel: 'Book Consultation',
+      highlights: ['Residential Interiors', '3D Visualizations', 'Project Gallery'],
+    },
+    gallery: [
+      {
+        label: 'Live Architecture Preview',
+        caption: 'Editorial interior design showcase and gallery.',
+        imageUrl: '/images/demo-mahi-interior.png',
+      },
+    ],
+  },
+  {
+    id: 'demo-bihar-zaika',
+    slug: 'bihar-zaika',
+    title: 'Bihar Zaika',
+    subtitle: 'Traditional Food Brand',
+    category: 'Food & Beverage',
+    industry: 'Food & Beverage – Traditional Food Brand',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-bihar-zaika.png',
+    imageAlt: 'Desktop preview of Bihar Zaika traditional food brand website',
+    shortOverview:
+      'Traditional Bihari food brand website featuring regional products, product collections, festival gifting and WhatsApp ordering.',
+    description:
+      'An authentic regional food brand demo website for Bihar Zaika, celebrating traditional Bihari delicacies, curated product collections, festive gifting hampers, and direct WhatsApp ordering.',
+    objective:
+      'Bring authentic regional flavors online with storytelling, clear product collections, and frictionless WhatsApp order placement.',
+    designApproach:
+      'Warm cultural visual identity, structured regional product collections, festive gifting highlights, and instant WhatsApp ordering buttons.',
+    keyFeatures: [
+      'Authentic regional Bihari product collections',
+      'Festival gifting & curated hamper showcase',
+      'Direct WhatsApp ordering integration',
+      'Mobile-first catalog browsing',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'WhatsApp Integration'],
+    outcomeVerified: false,
+    demoUrl: 'https://gorgeous-cobbler-e9db90.netlify.app/',
+    mockupMeta: {
+      domain: 'gorgeous-cobbler-e9db90.netlify.app',
+      headline: 'Authentic Regional Flavors & Festive Gifting',
+      subheadline:
+        'Explore traditional Bihari delicacies and order curated packs directly on WhatsApp.',
+      ctaLabel: 'Order on WhatsApp',
+      highlights: ['Regional Products', 'Festival Gifting', 'WhatsApp Order'],
+    },
+    gallery: [
+      {
+        label: 'Live Brand Preview',
+        caption: 'Traditional food catalog and festive gifting showcase.',
+        imageUrl: '/images/demo-bihar-zaika.png',
+      },
+    ],
+  },
+  {
+    id: 'demo-the-studio-by-srishti',
+    slug: 'the-studio-by-srishti',
+    title: 'The Studio by Srishti',
+    subtitle: 'Luxury Beauty Salon',
+    category: 'Beauty & Lifestyle',
+    industry: 'Beauty & Lifestyle – Premium Salon',
+    projectType: 'demo',
+    featured: true,
+    published: true,
+    imageUrl: '/images/demo-the-studio-by-srishti.png',
+    imageAlt: 'Desktop preview of The Studio by Srishti luxury salon website',
+    shortOverview:
+      'Luxury salon website featuring services, specialists, appointment booking, gallery and salon branding.',
+    description:
+      'A bespoke luxury salon demo website for The Studio by Srishti, highlighting signature beauty services, specialist profiles, studio gallery, cohesive salon branding, and seamless appointment booking.',
+    objective:
+      'Reflect a refined luxury salon brand identity while converting visitors into confirmed appointments.',
+    designApproach:
+      'Cohesive luxury salon branding, specialist spotlights, curated service menus, and direct booking CTAs.',
+    keyFeatures: [
+      'Curated beauty & salon service showcase',
+      'Specialists & studio lookbook gallery',
+      'Streamlined appointment booking flow',
+      'Responsive experience across mobile and desktop',
+    ],
+    techStack: ['React', 'Tailwind CSS', 'Responsive UI', 'Netlify'],
+    outcomeVerified: false,
+    demoUrl: 'https://quiet-meerkat-4e2110.netlify.app/#/client/the-studio-by-srishti',
+    mockupMeta: {
+      domain: 'quiet-meerkat-4e2110.netlify.app',
+      headline: 'Luxury Beauty, Specialists & Bespoke Salon Care',
+      subheadline:
+        'Discover signature treatments, meet our specialists, and book your salon visit.',
+      ctaLabel: 'Book Visit',
+      highlights: ['Salon Branding', 'Specialists', 'Appointment Booking'],
+    },
+    gallery: [
+      {
+        label: 'Live Salon Preview',
+        caption: 'Luxury salon branding, services, and booking experience.',
+        imageUrl: '/images/demo-the-studio-by-srishti.png',
+      },
+    ],
+  },
+  {
     id: 'proj-dental-clinic',
     slug: 'auradental-clinic-experience',
     title: 'Dental Clinic Website',
@@ -25,7 +294,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Healthcare',
     industry: 'Healthcare & Dental Clinics',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-dental.webp',
     imageAlt: 'Laptop displaying a modern dental clinic website on a clean architectural desk',
@@ -36,14 +305,14 @@ export const PROJECTS: ProjectItem[] = [
     objective:
       'Show how dental and healthcare clinics can replace outdated pages with fast, calm, mobile-first patient experiences.',
     designApproach:
-      'Clean white editorial sections, calm teal-green accents, clear doctor profile placeholders, and accessible appointment scheduling flows.',
+      'Clean editorial sections, calm accents, clear doctor profile placeholders, and accessible appointment scheduling flows.',
     keyFeatures: [
       'Treatment breakdown pages with recovery & preparation FAQs',
       'Mobile-first appointment inquiry & WhatsApp reception link',
       'Clinic hours, directions, and accessibility-ready navigation',
       'Validated intake form with privacy consent',
     ],
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/auradental-clinic-experience#interactive-preview',
     mockupMeta: {
@@ -74,7 +343,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Beauty & Lifestyle',
     industry: 'Beauty & Salon Businesses',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-salon.webp',
     imageAlt: 'Desktop display showing a luxury hair and beauty salon website on a travertine desk',
@@ -92,7 +361,7 @@ export const PROJECTS: ProjectItem[] = [
       'Stylist & studio atmosphere gallery',
       'Fast mobile browsing for social media traffic',
     ],
-    techStack: ['React', 'TypeScript', 'Webflow / Custom UI', 'Tailwind CSS'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/velvet-atelier-salon-concept#interactive-preview',
     mockupMeta: {
@@ -123,7 +392,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Real Estate',
     industry: 'Interior Design & Real Estate',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-interior.webp',
     imageAlt: 'Widescreen monitor in an architecture studio displaying an interior design portfolio website',
@@ -134,14 +403,14 @@ export const PROJECTS: ProjectItem[] = [
     objective:
       'Balance visual storytelling with structured inquiry fields covering property type, approximate area, and timeline.',
     designApproach:
-      'Spacious white editorial grids, restrained borders, clear process milestones, and high-resolution spatial photography.',
+      'Spacious editorial grids, restrained borders, clear process milestones, and high-resolution spatial photography.',
     keyFeatures: [
       'Filterable residential and commercial project gallery',
       'Structured client brief intake form',
       'Design-to-handover workflow overview',
       'Responsive desktop and mobile portfolio layouts',
     ],
-    techStack: ['React', 'TypeScript', 'Figma', 'Supabase'],
+    techStack: ['React', 'TypeScript', 'Figma'],
     outcomeVerified: false,
     demoUrl: '/portfolio/kora-spatial-interior-studio#interactive-preview',
     mockupMeta: {
@@ -168,7 +437,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Business',
     industry: 'Fitness & Wellness',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-gym.webp',
     imageAlt: 'Laptop displaying a modern gym and strength club website on a wooden studio desk',
@@ -186,7 +455,7 @@ export const PROJECTS: ProjectItem[] = [
       'Trial-session inquiry form + WhatsApp link',
       'Responsive schedule & studio FAQ sections',
     ],
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/apex-kinetic-fitness-landing#interactive-preview',
     mockupMeta: {
@@ -210,10 +479,10 @@ export const PROJECTS: ProjectItem[] = [
     slug: 'saffron-ember-restaurant-demo',
     title: 'Restaurant Website',
     subtitle: 'Saffron & Ember Kitchen',
-    category: 'Food',
+    category: 'Food & Beverage',
     industry: 'Restaurants & Hospitality',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-restaurant.webp',
     imageAlt: 'Desktop monitor on a wooden dining table displaying a modern restaurant website',
@@ -231,7 +500,7 @@ export const PROJECTS: ProjectItem[] = [
       'One-tap directions, hours, and WhatsApp concierge',
       'Technical local SEO structure',
     ],
-    techStack: ['React', 'TypeScript', 'WordPress / Custom UI', 'Tailwind CSS'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/saffron-ember-restaurant-demo#interactive-preview',
     mockupMeta: {
@@ -258,7 +527,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Business',
     industry: 'Professional Services',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-business.webp',
     imageAlt: 'Sleek laptop on an office desk showing a clean corporate business website',
@@ -269,14 +538,14 @@ export const PROJECTS: ProjectItem[] = [
     objective:
       'Help professional service providers communicate expertise clearly without cluttered corporate jargon.',
     designApproach:
-      'Crisp white editorial layout, dark forest-green accents, structured service templates, and accessible contrast.',
+      'Crisp editorial layout, structured service templates, and accessible contrast.',
     keyFeatures: [
       'Dedicated practice-area & service detail templates',
       'Qualified consultation inquiry form',
       'Technical SEO & Organization schema markup',
       'Fast, accessible navigation across devices',
     ],
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/meridian-corporate-advisory#interactive-preview',
     mockupMeta: {
@@ -303,7 +572,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'E-commerce',
     industry: 'E-commerce & Skincare',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-ecommerce.webp',
     imageAlt: 'Desktop monitor and phone showing a clean e-commerce skincare storefront',
@@ -314,7 +583,7 @@ export const PROJECTS: ProjectItem[] = [
     objective:
       'Demonstrate fast, distraction-free online shopping experiences tailored for growing retail brands.',
     designApproach:
-      'Neutral stone surfaces, crisp product cards, clear variant selectors, and uncluttered cart summary.',
+      'Neutral surfaces, crisp product cards, clear variant selectors, and uncluttered cart summary.',
     keyFeatures: [
       'Category filter and instant product search',
       'Mobile-friendly cart drawer UX',
@@ -345,10 +614,10 @@ export const PROJECTS: ProjectItem[] = [
     slug: 'lumina-academy-education-demo',
     title: 'Education Website',
     subtitle: 'Lumina Learning Academy',
-    category: 'Education',
+    category: 'Business',
     industry: 'Education & Training',
     projectType: 'demo',
-    featured: true,
+    featured: false,
     published: true,
     imageUrl: '/images/project-business.webp',
     imageAlt: 'Modern laptop displaying an education academy and course directory website',
@@ -366,7 +635,7 @@ export const PROJECTS: ProjectItem[] = [
       'Parent & student FAQ accordions',
       'Mobile-first reading experience',
     ],
-    techStack: ['React', 'TypeScript', 'WordPress', 'Supabase'],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS'],
     outcomeVerified: false,
     demoUrl: '/portfolio/lumina-academy-education-demo#interactive-preview',
     mockupMeta: {

@@ -30,10 +30,10 @@ export function Accordion({ items, className }: AccordionProps) {
           <div
             key={item.id ?? item.question}
             className={cn(
-              'overflow-hidden rounded-xl border transition-colors duration-200',
+              'overflow-hidden rounded-2xl border backdrop-blur-md transition-all duration-200',
               isOpen
-                ? 'border-[#153D30]/35 bg-[#FFFFFF] shadow-card'
-                : 'border-[#E5E9E3] bg-[#FFFFFF] hover:border-[#153D30]/25',
+                ? 'border-[#B7FF45]/40 bg-[#10251D]/65 shadow-[0_16px_40px_-20px_rgba(0,0,0,0.8),0_0_24px_-12px_rgba(183,255,69,0.2)]'
+                : 'border-white/10 bg-[#0D1713]/70 hover:border-[#20C997]/35',
             )}
           >
             <h3>
@@ -43,14 +43,14 @@ export function Accordion({ items, className }: AccordionProps) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-display text-base font-semibold text-[#151B18] sm:px-6 sm:py-5 sm:text-lg"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-display text-base font-semibold text-[#F5F7F5] sm:px-6 sm:py-5 sm:text-lg"
               >
                 <span>{item.question}</span>
                 <ChevronDown
                   aria-hidden="true"
                   className={cn(
-                    'h-5 w-5 shrink-0 text-[#4B5563] transition-transform duration-200',
-                    isOpen && 'rotate-180 text-[#153D30]',
+                    'h-5 w-5 shrink-0 text-[#9CA3AF] transition-transform duration-200',
+                    isOpen && 'rotate-180 text-[#B7FF45]',
                   )}
                 />
               </button>
@@ -68,7 +68,7 @@ export function Accordion({ items, className }: AccordionProps) {
                   transition={{ duration: 0.22, ease: 'easeOut' }}
                   className="overflow-hidden"
                 >
-                  <div className="border-t border-[#E5E9E3] px-5 pb-5 pt-4 text-sm leading-relaxed text-[#4B5563] sm:px-6 sm:text-base">
+                  <div className="border-t border-white/10 px-5 pb-5 pt-4 text-sm leading-relaxed text-[#9CA3AF] sm:px-6 sm:text-base">
                     {item.answer}
                   </div>
                 </motion.div>

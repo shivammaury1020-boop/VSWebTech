@@ -137,7 +137,7 @@ export function BrandLogo({ className, variant = 'dark' }: BrandLogoProps) {
           className={cn(
             'font-display text-lg font-extrabold tracking-tight transition-colors duration-200',
             isLightText
-              ? 'text-[#FFFFFF] group-hover:text-[#B8F36A]'
+              ? 'text-[#F5F7F5] group-hover:text-[#B7FF45]'
               : 'text-[#151B18] group-hover:text-[#153D30]',
           )}
         >
@@ -146,7 +146,7 @@ export function BrandLogo({ className, variant = 'dark' }: BrandLogoProps) {
         <span
           className={cn(
             'mt-1 text-[10px] font-semibold uppercase tracking-[0.18em]',
-            isLightText ? 'text-[#B8F36A]' : 'text-[#4B5563]',
+            isLightText ? 'text-[#B7FF45]' : 'text-[#4B5563]',
           )}
         >
           {siteConfig.brand.subtitle}

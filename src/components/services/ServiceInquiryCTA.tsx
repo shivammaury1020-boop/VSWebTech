@@ -4,17 +4,17 @@ import { WhatsAppAction } from '@/components/ui/WhatsAppAction';
 
 export function ServiceInquiryCTA() {
   return (
-    <section className="bg-[#102D24] py-16 text-[#FFFFFF] sm:py-20">
+    <section className="bg-[#080D0B] py-16 text-[#F5F7F5] sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-start justify-between gap-8 rounded-3xl border border-white/15 bg-[#153D30]/80 p-8 sm:p-12 lg:flex-row lg:items-center">
+        <div className="glass-panel flex flex-col items-start justify-between gap-8 rounded-3xl border border-[#B7FF45]/25 p-8 sm:p-12 lg:flex-row lg:items-center">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B8F36A]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B7FF45]">
               CUSTOM SOLUTIONS
             </p>
-            <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#F5F7F5] sm:text-4xl">
               Looking for Something Different?
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-white/80">
+            <p className="mt-3 text-base leading-relaxed text-[#9CA3AF]">
               Tell us what your business needs. We&apos;ll help you find the right digital solution.
             </p>
           </div>

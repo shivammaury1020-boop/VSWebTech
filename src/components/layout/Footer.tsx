@@ -10,13 +10,19 @@ export function Footer() {
   const activeSocials = siteConfig.socials.filter((item) => Boolean(item.href));
 
   return (
-    <footer className="bg-[#171C1B] text-[#FFFFFF]">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-[#050807] text-[#F5F7F5]">
+      {/* Subtle futuristic ambient glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-32 left-1/2 h-64 w-[38rem] -translate-x-1/2 rounded-full bg-[#20C997]/10 blur-3xl"
+      />
+
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Left Column: Brand + Socials */}
           <div className="lg:col-span-4">
             <BrandLogo variant="light" />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/75">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#9CA3AF]">
               {siteConfig.brand.primaryTagline}
             </p>
 
@@ -29,7 +35,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="inline-flex items-center rounded-lg border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium text-white/85 transition-colors hover:border-[#B8F36A]/60 hover:text-[#B8F36A]"
+                  className="inline-flex items-center rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-[#F5F7F5]/85 transition-all hover:border-[#B7FF45]/50 hover:bg-[#10251D] hover:text-[#B7FF45]"
                 >
                   {social.label}
                 </a>
@@ -39,20 +45,20 @@ export function Footer() {
                 variant="outline-light"
                 size="sm"
                 label="WhatsApp"
-                className="border-white/15 bg-white/5 px-3 py-1.5 text-xs hover:border-[#B8F36A]/60 hover:text-[#B8F36A]"
+                className="border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs hover:border-[#B7FF45]/50 hover:text-[#B7FF45]"
               />
             </div>
           </div>
 
           {/* Quick Links */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-bold text-[#FFFFFF]">Quick Links</h3>
+            <h3 className="font-display text-sm font-bold text-[#F5F7F5]">Quick Links</h3>
             <ul className="mt-4 space-y-2.5">
               {NAV_LINKS.map((link) => (
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                    className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                   >
                     {link.label}
                   </Link>
@@ -63,13 +69,13 @@ export function Footer() {
 
           {/* Our Services */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-bold text-[#FFFFFF]">Our Services</h3>
+            <h3 className="font-display text-sm font-bold text-[#F5F7F5]">Our Services</h3>
             <ul className="mt-4 space-y-2.5">
               {HOME_SERVICES.map((service) => (
                 <li key={service.slug}>
                   <Link
                     to={`/services/${service.slug}`}
-                    className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                    className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                   >
                     {service.title}
                   </Link>
@@ -80,12 +86,12 @@ export function Footer() {
 
           {/* Resources */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-bold text-[#FFFFFF]">Resources</h3>
+            <h3 className="font-display text-sm font-bold text-[#F5F7F5]">Resources</h3>
             <ul className="mt-4 space-y-2.5">
               <li>
                 <Link
                   to="/#faq"
-                  className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
                   FAQs
                 </Link>
@@ -93,7 +99,7 @@ export function Footer() {
               <li>
                 <Link
                   to="/industries"
-                  className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
                   Industries
                 </Link>
@@ -101,7 +107,7 @@ export function Footer() {
               <li>
                 <Link
                   to="/pricing"
-                  className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
                   Pricing &amp; Scope
                 </Link>
@@ -109,7 +115,7 @@ export function Footer() {
               <li>
                 <Link
                   to="/privacy-policy"
-                  className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
                   Privacy Policy
                 </Link>
@@ -117,7 +123,7 @@ export function Footer() {
               <li>
                 <Link
                   to="/terms"
-                  className="text-sm text-white/70 transition-colors hover:text-[#B8F36A]"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
                   Terms &amp; Conditions
                 </Link>
@@ -127,16 +133,16 @@ export function Footer() {
 
           {/* Contact Information */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-bold text-[#FFFFFF]">
+            <h3 className="font-display text-sm font-bold text-[#F5F7F5]">
               Contact Info
             </h3>
-            <ul className="mt-4 space-y-3 text-sm text-white/80">
+            <ul className="mt-4 space-y-3 text-sm text-[#9CA3AF]">
               {siteConfig.contact.phones.map((phone) => (
                 <li key={phone.href} className="flex items-start gap-2.5">
-                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#B8F36A]" aria-hidden="true" />
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <a
                     href={phone.href}
-                    className="font-medium transition-colors hover:text-[#B8F36A]"
+                    className="font-medium text-[#F5F7F5]/90 transition-colors hover:text-[#B7FF45]"
                   >
                     {phone.display}
                   </a>
@@ -144,10 +150,10 @@ export function Footer() {
               ))}
 
               <li className="flex items-start gap-2.5">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#B8F36A]" aria-hidden="true" />
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
-                  className="break-all transition-colors hover:text-[#B8F36A]"
+                  className="break-all text-[#F5F7F5]/90 transition-colors hover:text-[#B7FF45]"
                 >
                   {siteConfig.contact.email}
                 </a>
@@ -163,8 +169,8 @@ export function Footer() {
               </li>
 
               {(siteConfig.contact.city || siteConfig.contact.country) && (
-                <li className="flex items-start gap-2.5 pt-1 text-white/70">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B8F36A]" aria-hidden="true" />
+                <li className="flex items-start gap-2.5 pt-1 text-[#9CA3AF]">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#20C997]" aria-hidden="true" />
                   <span>
                     {[siteConfig.contact.city, siteConfig.contact.country]
                       .filter(Boolean)
@@ -176,15 +182,15 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-white/60 sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-[#6B7280] sm:flex-row sm:items-center">
           <p>
             &copy; {currentYear} {siteConfig.brand.name}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-6">
-            <Link to="/privacy-policy" className="hover:text-[#FFFFFF]">
+            <Link to="/privacy-policy" className="transition-colors hover:text-[#F5F7F5]">
               Privacy Policy
             </Link>
-            <Link to="/terms" className="hover:text-[#FFFFFF]">
+            <Link to="/terms" className="transition-colors hover:text-[#F5F7F5]">
               Terms &amp; Conditions
             </Link>
           </div>

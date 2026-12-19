@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { Button } from '@/components/ui/Button';
+import { MagneticButton } from '@/components/ui/MotionPrimitives';
 import { NAV_LINKS } from '@/config/site';
 import { cn } from '@/utils/cn';
 
@@ -30,12 +31,12 @@ export function Header() {
   }, [mobileOpen]);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[#E5E9E3] bg-[#FFFFFF]/95 backdrop-blur-md">
+    <header className="sticky top-0 z-40 w-full border-b border-white/10 bg-[#080D0B]/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:h-20 sm:px-6 lg:px-8">
-        <BrandLogo variant="dark" />
+        <BrandLogo variant="light" />
 
         {/* Center Navigation */}
-        <nav aria-label="Main navigation" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.03] px-2 py-1.5 backdrop-blur-md lg:flex">
           {NAV_LINKS.map((link) => (
             <NavLink
               key={link.to}
@@ -43,34 +44,26 @@ export function Header() {
               end={link.to === '/'}
               className={({ isActive }) =>
                 cn(
-                  'relative px-3.5 py-2 text-sm font-medium transition-colors',
+                  'relative rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200',
                   isActive
-                    ? 'font-semibold text-[#151B18]'
-                    : 'text-[#4B5563] hover:text-[#151B18]',
+                    ? 'bg-[#10251D] font-semibold text-[#B7FF45] shadow-[inset_0_0_0_1px_rgba(183,255,69,0.3)]'
+                    : 'text-[#9CA3AF] hover:bg-white/[0.05] hover:text-[#F5F7F5]',
                 )
               }
             >
-              {({ isActive }) => (
-                <>
-                  <span>{link.label}</span>
-                  {isActive && (
-                    <span
-                      aria-hidden="true"
-                      className="absolute inset-x-3.5 -bottom-[1px] h-0.5 rounded-full bg-[#153D30]"
-                    />
-                  )}
-                </>
-              )}
+              {link.label}
             </NavLink>
           ))}
         </nav>
 
         {/* Right Primary Quote CTA */}
         <div className="hidden items-center lg:flex">
-          <Button to="/contact" variant="dark" size="md">
-            <span>Get a Free Quote</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Button>
+          <MagneticButton>
+            <Button to="/contact" variant="primary" size="md">
+              <span>Get a Free Quote</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Button>
+          </MagneticButton>
         </div>
 
         {/* Mobile Menu Trigger */}
@@ -80,7 +73,7 @@ export function Header() {
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-drawer"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E5E9E3] bg-[#FFFFFF] text-[#151B18] transition-colors hover:bg-[#F5F6F2] lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-[#10251D]/70 text-[#F5F7F5] transition-colors hover:border-[#B7FF45]/45 lg:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -98,7 +91,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={prefersReducedMotion ? undefined : { opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="border-t border-[#E5E9E3] bg-[#FFFFFF] px-4 pb-6 pt-4 shadow-card lg:hidden"
+            className="border-t border-white/10 bg-[#080D0B]/95 px-4 pb-6 pt-4 backdrop-blur-xl lg:hidden"
           >
             <nav aria-label="Mobile links" className="flex flex-col space-y-1">
               {NAV_LINKS.map((link) => (
@@ -109,23 +102,23 @@ export function Header() {
                   onClick={() => setMobileOpen(false)}
                   className={({ isActive }) =>
                     cn(
-                      'flex items-center justify-between rounded-lg px-4 py-3 text-base font-medium transition-colors',
+                      'flex items-center justify-between rounded-xl px-4 py-3 text-base font-medium transition-colors',
                       isActive
-                        ? 'bg-[#F5F6F2] font-semibold text-[#153D30]'
-                        : 'text-[#4B5563] hover:bg-[#F5F6F2] hover:text-[#151B18]',
+                        ? 'border border-[#B7FF45]/30 bg-[#10251D]/80 font-semibold text-[#B7FF45]'
+                        : 'text-[#9CA3AF] hover:bg-white/[0.05] hover:text-[#F5F7F5]',
                     )
                   }
                 >
                   <span>{link.label}</span>
-                  <ArrowRight className="h-4 w-4 opacity-50" aria-hidden="true" />
+                  <ArrowRight className="h-4 w-4 opacity-60" aria-hidden="true" />
                 </NavLink>
               ))}
             </nav>
 
-            <div className="mt-5 border-t border-[#E5E9E3] pt-4">
+            <div className="mt-5 border-t border-white/10 pt-4">
               <Button
                 to="/contact"
-                variant="dark"
+                variant="primary"
                 size="md"
                 className="w-full"
                 onClick={() => setMobileOpen(false)}

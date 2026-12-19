@@ -33,21 +33,21 @@ export function IndustryDetailPage() {
         canonicalPath={`/industries/${industry.slug}`}
       />
 
-      <section className="bg-[#102D24] py-14 text-[#FFFFFF] sm:py-20">
+      <section className="bg-[#080D0B] border-b border-white/10 py-14 text-[#FFFFFF] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             to="/industries"
-            className="inline-flex items-center gap-2 text-xs font-medium text-white/75 hover:text-[#B8F36A]"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[#9CA3AF] hover:text-[#B7FF45]"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Back to All Industries</span>
           </Link>
 
           <div className="mt-6 flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#153D30] text-[#B8F36A]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#10251D] text-[#B7FF45]">
               <IconResolver name={industry.iconName} className="h-6 w-6" aria-hidden="true" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#B8F36A]">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#B7FF45]">
               Industry Solution
             </span>
           </div>
@@ -55,7 +55,7 @@ export function IndustryDetailPage() {
           <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-5xl">
             Websites for {industry.name}
           </h1>
-          <p className="mt-4 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#9CA3AF] sm:text-lg">
             {industry.heroSummary}
           </p>
 
@@ -78,15 +78,15 @@ export function IndustryDetailPage() {
         </div>
       </section>
 
-      <section className="bg-[#FFFFFF] py-16 sm:py-20">
+      <section className="bg-[#080D0B] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-7 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">
+          <div className="rounded-2xl border border-white/10 bg-[#080D0B] p-7 shadow-card">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
               Common Business Challenges
             </h2>
             <ul className="mt-4 space-y-3">
               {industry.challenges.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
                   <AlertTriangle
                     className="mt-0.5 h-4 w-4 shrink-0 text-amber-600"
                     aria-hidden="true"
@@ -97,15 +97,15 @@ export function IndustryDetailPage() {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-7 shadow-card">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">
+          <div className="rounded-2xl border border-white/10 bg-[#080D0B] p-7 shadow-card">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
               Recommended Website Features
             </h2>
             <ul className="mt-4 space-y-3">
               {industry.recommendedFeatures.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
                   <CheckCircle2
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]"
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]"
                     aria-hidden="true"
                   />
                   <span>{item}</span>
@@ -114,13 +114,13 @@ export function IndustryDetailPage() {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E9E3] bg-[#F5F6F2] p-7">
-            <h2 className="font-display text-xl font-bold text-[#151B18]">Digital Solutions</h2>
+          <div className="rounded-2xl border border-white/10 bg-[#0A120F] p-7">
+            <h2 className="font-display text-xl font-bold text-[#F5F7F5]">Digital Solutions</h2>
             <ul className="mt-4 space-y-3">
               {industry.solutions.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
                   <CheckCircle2
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]"
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]"
                     aria-hidden="true"
                   />
                   <span>{item}</span>
@@ -132,14 +132,14 @@ export function IndustryDetailPage() {
       </section>
 
       {demoProject && (
-        <section className="border-y border-[#E5E9E3] bg-[#F5F6F2] py-16 sm:py-20">
+        <section className="border-y border-white/10 bg-[#0A120F] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div className="lg:col-span-5">
               <Badge variant="lime">DEMO PROJECT</Badge>
-              <h2 className="mt-4 font-display text-2xl font-bold text-[#151B18] sm:text-3xl">
+              <h2 className="mt-4 font-display text-2xl font-bold text-[#F5F7F5] sm:text-3xl">
                 {demoProject.title}
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#4B5563]">
+              <p className="mt-3 text-sm leading-relaxed text-[#9CA3AF]">
                 {demoProject.description}
               </p>
               <Button
@@ -160,9 +160,9 @@ export function IndustryDetailPage() {
       )}
 
       {industry.faqs.length > 0 && (
-        <section className="bg-[#FFFFFF] py-16 sm:py-20">
+        <section className="bg-[#080D0B] py-16 sm:py-20">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <h2 className="font-display text-2xl font-bold text-[#151B18]">
+            <h2 className="font-display text-2xl font-bold text-[#F5F7F5]">
               {industry.shortName} Website FAQs
             </h2>
             <Accordion items={industry.faqs} className="mt-6" />

@@ -86,9 +86,9 @@ function TechLogoMark({ techKey }: { techKey: string }) {
 
 export function TechTrustStrip() {
   return (
-    <section className="border-b border-[#E5E9E3] bg-[#FFFFFF] py-8">
+    <section className="border-y border-white/10 bg-[#0A120F] py-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="text-center text-[11px] font-bold uppercase tracking-[0.2em] text-[#4B5563]">
+        <p className="text-center text-[11px] font-bold uppercase tracking-[0.22em] text-[#9CA3AF]">
           POWERED BY MODERN TECHNOLOGY
         </p>
 
@@ -96,7 +96,7 @@ export function TechTrustStrip() {
           {TECH_PARTNERS.map((tech) => (
             <div
               key={tech.key}
-              className="group inline-flex items-center gap-2 text-[#4B5563]/75 transition-colors duration-200 hover:text-[#153D30]"
+              className="group inline-flex items-center gap-2 text-[#9CA3AF]/80 transition-all duration-200 hover:text-[#B7FF45]"
             >
               <TechLogoMark techKey={tech.key} />
               <span className="font-display text-base font-bold tracking-tight sm:text-lg">

@@ -8,17 +8,17 @@ interface BadgeProps {
 }
 
 const BADGE_CLASSES = {
-  forest: 'border-[#153D30]/15 bg-[#153D30]/8 text-[#153D30]',
-  lime: 'border-[#B8F36A] bg-[#B8F36A]/25 text-[#102D24]',
-  neutral: 'border-[#E5E9E3] bg-[#F5F6F2] text-[#4B5563]',
-  dark: 'border-[#171C1B] bg-[#171C1B] text-[#FFFFFF]',
+  forest: 'border-[#20C997]/30 bg-[#10251D]/80 text-[#20C997]',
+  lime: 'border-[#B7FF45]/45 bg-[#B7FF45]/15 text-[#B7FF45]',
+  neutral: 'border-white/15 bg-white/[0.05] text-[#9CA3AF]',
+  dark: 'border-white/15 bg-[#080D0B]/90 text-[#F5F7F5]',
 };
 
 export function Badge({ children, variant = 'forest', className }: BadgeProps) {
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold tracking-wide',
+        'inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold tracking-wide backdrop-blur-md',
         BADGE_CLASSES[variant],
         className,
       )}

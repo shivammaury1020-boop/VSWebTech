@@ -45,9 +45,9 @@ export function ServiceDetails({
   const content = (
     <div className="space-y-7">
       {/* Header Summary */}
-      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#E5E9E3] pb-6">
+      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-6">
         <div className="flex items-start gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#153D30] text-[#B8F36A]">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#B7FF45]/30 bg-[#10251D] text-[#B7FF45]">
             <IconResolver name={service.iconName} className="h-6 w-6" aria-hidden="true" />
           </div>
           <div>
@@ -55,7 +55,7 @@ export function ServiceDetails({
               <Badge variant="forest">{service.categoryTitle}</Badge>
               <Badge variant="lime">{pricingInfo.label}</Badge>
             </div>
-            <h2 className="mt-2 font-display text-2xl font-extrabold text-[#151B18] sm:text-3xl">
+            <h2 className="mt-2 font-display text-2xl font-extrabold text-[#F5F7F5] sm:text-3xl">
               {service.title}
             </h2>
           </div>
@@ -66,7 +66,7 @@ export function ServiceDetails({
             type="button"
             onClick={onClose}
             aria-label="Close service details"
-            className="rounded-lg border border-[#E5E9E3] p-2 text-[#4B5563] transition-colors hover:bg-[#F5F7F3] hover:text-[#151B18]"
+            className="rounded-lg border border-white/15 bg-white/[0.04] p-2 text-[#9CA3AF] transition-colors hover:border-[#B7FF45]/40 hover:text-[#F5F7F5]"
           >
             <X className="h-5 w-5" />
           </button>
@@ -75,25 +75,25 @@ export function ServiceDetails({
 
       {/* Overview */}
       <div>
-        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#153D30]">
+        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#B7FF45]">
           Service Overview
         </h3>
-        <p className="mt-2 text-sm leading-relaxed text-[#4B5563] sm:text-base">
+        <p className="mt-2 text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
           {service.overview}
         </p>
       </div>
 
       {/* Included & Benefits */}
       <div className="grid gap-5 md:grid-cols-2">
-        <div className="rounded-xl border border-[#E5E9E3] bg-[#F5F7F3] p-5">
-          <h3 className="font-display text-base font-bold text-[#151B18]">
+        <div className="rounded-xl border border-white/10 bg-white/[0.03] p-5">
+          <h3 className="font-display text-base font-bold text-[#F5F7F5]">
             What Is Included
           </h3>
           <ul className="mt-3 space-y-2.5">
             {service.included.map((item) => (
-              <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
+              <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
                 <CheckCircle2
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]"
                   aria-hidden="true"
                 />
                 <span>{item}</span>
@@ -102,15 +102,15 @@ export function ServiceDetails({
           </ul>
         </div>
 
-        <div className="rounded-xl border border-[#E5E9E3] bg-[#FFFFFF] p-5 shadow-sm">
-          <h3 className="font-display text-base font-bold text-[#151B18]">
+        <div className="rounded-xl border border-white/10 bg-[#10251D]/45 p-5">
+          <h3 className="font-display text-base font-bold text-[#F5F7F5]">
             Key Benefits
           </h3>
           <ul className="mt-3 space-y-2.5">
             {service.benefits.map((item) => (
-              <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
+              <li key={item} className="flex items-start gap-2.5 text-sm text-[#9CA3AF]">
                 <CheckCircle2
-                  className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#20C997]"
                   aria-hidden="true"
                 />
                 <span>{item}</span>
@@ -122,7 +122,7 @@ export function ServiceDetails({
 
       {/* Suitable Business Types */}
       <div>
-        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#153D30]">
+        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#B7FF45]">
           Suitable Business Types
         </h3>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -136,29 +136,29 @@ export function ServiceDetails({
 
       {/* How the Service Works */}
       <div>
-        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#153D30]">
+        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#B7FF45]">
           How the Service Works
         </h3>
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {service.howItWorks.map((step, idx) => (
             <div
               key={step.title}
-              className="rounded-xl border border-[#E5E9E3] bg-[#F5F7F3]/70 p-4"
+              className="rounded-xl border border-white/10 bg-white/[0.03] p-4"
             >
-              <span className="font-mono text-[11px] font-bold text-[#153D30]">
+              <span className="font-mono text-[11px] font-bold text-[#20C997]">
                 STEP 0{idx + 1}
               </span>
-              <h4 className="mt-1 font-display text-sm font-bold text-[#151B18]">
+              <h4 className="mt-1 font-display text-sm font-bold text-[#F5F7F5]">
                 {step.title}
               </h4>
-              <p className="mt-1 text-xs leading-relaxed text-[#4B5563]">{step.detail}</p>
+              <p className="mt-1 text-xs leading-relaxed text-[#9CA3AF]">{step.detail}</p>
             </div>
           ))}
         </div>
       </div>
 
       {/* Actions */}
-      <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#E5E9E3] pt-6">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
         <div className="flex flex-wrap items-center gap-3">
           <Button to={inquiryUrl} variant="primary" size="md" onClick={onClose}>
             <span>Request a Quote</span>
@@ -176,7 +176,7 @@ export function ServiceDetails({
           <Link
             to={`/services/${service.slug}`}
             onClick={onClose}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#153D30] hover:underline"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#B7FF45] hover:underline"
           >
             <span>Open Dedicated Service Page</span>
             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
@@ -193,11 +193,11 @@ export function ServiceDetails({
         aria-modal="true"
         aria-label={`${service.title} details`}
         onClick={onClose}
-        className="fixed inset-0 z-50 flex items-center justify-center bg-[#171C1B]/65 p-4 backdrop-blur-sm"
+        className="fixed inset-0 z-50 flex items-center justify-center bg-[#040706]/80 p-4 backdrop-blur-md"
       >
         <div
           onClick={(e) => e.stopPropagation()}
-          className="max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-6 shadow-2xl sm:p-8"
+          className="glass-panel max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-white/15 p-6 shadow-2xl sm:p-8"
         >
           {content}
         </div>

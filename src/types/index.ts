@@ -4,6 +4,7 @@ export type ProjectCategory =
   | 'Education'
   | 'Healthcare'
   | 'Food'
+  | 'Food & Beverage'
   | 'Real Estate'
   | 'Beauty & Lifestyle';
 

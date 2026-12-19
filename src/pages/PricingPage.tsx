@@ -21,16 +21,20 @@ export function PricingPage() {
         canonicalPath="/pricing"
       />
 
-      {/* Forest Green Header Banner */}
-      <section className="bg-[#102D24] py-14 text-[#FFFFFF] sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B8F36A]">
+      {/* Futuristic Header Banner */}
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#080D0B] py-14 text-[#F5F7F5] sm:py-20">
+        <div
+          aria-hidden="true"
+          className="bg-grid-futuristic pointer-events-none absolute inset-0 opacity-70"
+        />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B7FF45]">
             {PRICING_SETTINGS.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-4xl font-display text-4xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-5xl">
+          <h1 className="mt-3 max-w-4xl font-display text-4xl font-extrabold tracking-tight text-[#F5F7F5] sm:text-5xl">
             {PRICING_SETTINGS.heading}
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#9CA3AF] sm:text-lg">
             {PRICING_SETTINGS.supportingText}
           </p>
         </div>
@@ -40,7 +44,7 @@ export function PricingPage() {
       <PricingSection3D id="packages" showHeader={false} />
 
       {/* Feature Comparison Table */}
-      <section className="border-y border-[#E5E9E3] bg-[#FFFFFF] py-16 sm:py-20">
+      <section className="border-y border-white/10 bg-[#0A120F] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="PLAN COMPARISON"
@@ -48,31 +52,31 @@ export function PricingPage() {
             description="Review exactly what is included in Basic, Premium, and Advanced website packages."
           />
 
-          <div className="mt-8 overflow-x-auto rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] shadow-card">
+          <div className="glass-panel mt-8 overflow-x-auto rounded-2xl">
             <table className="w-full min-w-[640px] border-collapse text-left text-sm">
               <thead>
-                <tr className="border-b border-[#E5E9E3] bg-[#F5F7F3]">
-                  <th className="px-5 py-4 font-display font-bold text-[#151B18]">
+                <tr className="border-b border-white/10 bg-[#10251D]/60">
+                  <th className="px-5 py-4 font-display font-bold text-[#F5F7F5]">
                     Included Feature
                   </th>
-                  <th className="px-5 py-4 font-display font-bold text-[#151B18]">
+                  <th className="px-5 py-4 font-display font-bold text-[#F5F7F5]">
                     Basic Website (₹10,000)
                   </th>
-                  <th className="px-5 py-4 font-display font-bold text-[#153D30]">
+                  <th className="px-5 py-4 font-display font-bold text-[#B7FF45]">
                     Premium Website (₹15,000)
                   </th>
-                  <th className="px-5 py-4 font-display font-bold text-[#151B18]">
+                  <th className="px-5 py-4 font-display font-bold text-[#F5F7F5]">
                     Advanced Website (₹25,000)
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E5E9E3]">
+              <tbody className="divide-y divide-white/10">
                 {PRICING_COMPARISON_ROWS.map((row) => (
-                  <tr key={row.feature} className="hover:bg-[#F5F7F3]/60">
-                    <td className="px-5 py-4 font-semibold text-[#151B18]">{row.feature}</td>
-                    <td className="px-5 py-4 text-[#4B5563]">{row.basic}</td>
-                    <td className="px-5 py-4 font-semibold text-[#153D30]">{row.premium}</td>
-                    <td className="px-5 py-4 text-[#4B5563]">{row.advanced}</td>
+                  <tr key={row.feature} className="transition-colors hover:bg-white/[0.03]">
+                    <td className="px-5 py-4 font-semibold text-[#F5F7F5]">{row.feature}</td>
+                    <td className="px-5 py-4 text-[#9CA3AF]">{row.basic}</td>
+                    <td className="px-5 py-4 font-semibold text-[#B7FF45]">{row.premium}</td>
+                    <td className="px-5 py-4 text-[#9CA3AF]">{row.advanced}</td>
                   </tr>
                 ))}
               </tbody>
@@ -82,13 +86,13 @@ export function PricingPage() {
       </section>
 
       {/* Add-ons & Domain/Hosting Conditions */}
-      <section className="bg-[#F5F7F3] py-16 sm:py-20">
+      <section className="bg-[#080D0B] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <h2 className="font-display text-2xl font-bold text-[#151B18]">
+            <h2 className="font-display text-2xl font-bold text-[#F5F7F5]">
               Optional Services &amp; Support
             </h2>
-            <p className="mt-2 text-sm text-[#4B5563]">
+            <p className="mt-2 text-sm text-[#9CA3AF]">
               {PRICING_SETTINGS.disclaimer}
             </p>
 
@@ -96,12 +100,12 @@ export function PricingPage() {
               {OPTIONAL_ADDONS.map((addon) => (
                 <div
                   key={addon.title}
-                  className="rounded-xl border border-[#E5E9E3] bg-[#FFFFFF] p-5 shadow-sm"
+                  className="glass-card-3d rounded-xl p-5"
                 >
-                  <h3 className="font-display text-base font-bold text-[#151B18]">
+                  <h3 className="font-display text-base font-bold text-[#F5F7F5]">
                     {addon.title}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#4B5563]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#9CA3AF]">
                     {addon.description}
                   </p>
                 </div>
@@ -110,10 +114,10 @@ export function PricingPage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="h-full rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-7 shadow-card">
-              <div className="flex items-center gap-2 text-[#153D30]">
+            <div className="glass-panel h-full rounded-2xl p-7">
+              <div className="flex items-center gap-2 text-[#B7FF45]">
                 <Info className="h-5 w-5" aria-hidden="true" />
-                <h2 className="font-display text-xl font-bold text-[#151B18]">
+                <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                   Domain, Hosting &amp; Optional Cost Conditions
                 </h2>
               </div>
@@ -122,12 +126,12 @@ export function PricingPage() {
                 {PRICING_SETTINGS.inclusionsClarification.map((item) => (
                   <div
                     key={item.label}
-                    className="rounded-xl border border-[#E5E9E3] bg-[#F5F7F3] p-4"
+                    className="rounded-xl border border-white/10 bg-white/[0.03] p-4"
                   >
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#153D30]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#20C997]">
                       {item.label}
                     </p>
-                    <p className="mt-1 text-sm leading-relaxed text-[#4B5563]">{item.detail}</p>
+                    <p className="mt-1 text-sm leading-relaxed text-[#9CA3AF]">{item.detail}</p>
                   </div>
                 ))}
               </div>
@@ -137,9 +141,9 @@ export function PricingPage() {
       </section>
 
       {/* Pricing FAQ */}
-      <section className="border-t border-[#E5E9E3] bg-[#FFFFFF] py-16 sm:py-20">
+      <section className="border-t border-white/10 bg-[#0A120F] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="font-display text-2xl font-bold text-[#151B18] sm:text-3xl">
+          <h2 className="font-display text-2xl font-bold text-[#F5F7F5] sm:text-3xl">
             Pricing &amp; Scope Questions
           </h2>
           <Accordion items={HOME_FAQS} className="mt-6" />

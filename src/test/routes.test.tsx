@@ -1,6 +1,6 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { Layout } from '@/components/layout/Layout';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
@@ -46,10 +46,22 @@ describe('VS WebTech redesigned pages & flows', () => {
     expect(screen.getByText(/FOR MODERN WEBSITE DESIGN/i)).toBeInTheDocument();
     expect(
       screen.getByRole('heading', {
-        name: /Stunning Websites for Bigger Business Dreams/i,
+        name: /Building Digital Experiences That Move Businesses Forward/i,
       }),
     ).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Website Design' })).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: 'Beauty & Wellness' }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: 'Fitness & Healthcare' }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: 'Food & Hospitality' }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: 'Business & Corporate' }),
+    ).toBeInTheDocument();
     expect(screen.getAllByText('DEMO PROJECT').length).toBeGreaterThan(0);
 
     const faqButton = screen.getByRole('button', { name: /How much does a website cost\?/i });
@@ -76,8 +88,36 @@ describe('VS WebTech redesigned pages & flows', () => {
     expect(waLinks.length).toBeGreaterThan(0);
   });
 
-  it('filters portfolio items by category on Portfolio page', () => {
+  it('renders all 6 live demo projects, verifies Live Demo external links, and filters portfolio by category', () => {
     renderRoute('/portfolio');
+
+    const expectedProjects = [
+      { title: 'Aura Majesty Studio', url: 'https://aura-123.vercel.app/' },
+      { title: 'O DRYFRUITO', url: 'https://tiny-dusk-0d5a21.netlify.app/' },
+      { title: 'The Bake House', url: 'https://wondrous-gingersnap-35c437.netlify.app/' },
+      { title: 'Mahi Interior', url: 'https://boisterous-taffy-6302ad.netlify.app/' },
+      { title: 'Bihar Zaika', url: 'https://gorgeous-cobbler-e9db90.netlify.app/' },
+      {
+        title: 'The Studio by Srishti',
+        url: 'https://quiet-meerkat-4e2110.netlify.app/#/client/the-studio-by-srishti',
+      },
+    ];
+
+    const liveDemoLinks = screen.getAllByRole('link', { name: /Live Demo/i });
+    for (const proj of expectedProjects) {
+      expect(screen.getByText(proj.title)).toBeInTheDocument();
+      const matchingLink = liveDemoLinks.find((el) => el.getAttribute('href') === proj.url);
+      expect(matchingLink).toBeDefined();
+      expect(matchingLink).toHaveAttribute('target', '_blank');
+      expect(matchingLink).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+
+    const foodTab = screen.getByRole('tab', { name: 'Food & Beverage' });
+    fireEvent.click(foodTab);
+    expect(screen.getByText('The Bake House')).toBeInTheDocument();
+    expect(screen.getByText('Bihar Zaika')).toBeInTheDocument();
+    expect(screen.queryByText('Aura Majesty Studio')).not.toBeInTheDocument();
+
     const healthcareTab = screen.getByRole('tab', { name: 'Healthcare' });
     fireEvent.click(healthcareTab);
     expect(screen.getByText('Dental Clinic Website')).toBeInTheDocument();
@@ -160,5 +200,60 @@ describe('VS WebTech redesigned pages & flows', () => {
     expect((screen.getByLabelText(/Required Service/i) as HTMLSelectElement).value).toBe(
       'Web Development',
     );
+  });
+
+  it('submits the Contact form directly to WhatsApp with a formatted inquiry message', async () => {
+    const openSpy = vi.spyOn(window, 'open').mockImplementation(() => null);
+    window.localStorage.clear();
+
+    renderRoute('/contact');
+
+    fireEvent.change(screen.getByLabelText(/Full Name/i), {
+      target: { value: 'Rohan Verma' },
+    });
+    fireEvent.change(screen.getByLabelText(/Business Name/i), {
+      target: { value: 'Verma Dental Clinic' },
+    });
+    fireEvent.change(screen.getByLabelText(/^Email/i), {
+      target: { value: 'rohan@vermadental.example' },
+    });
+    fireEvent.change(screen.getByLabelText(/WhatsApp \/ Phone Number/i), {
+      target: { value: '+91 9811122233' },
+    });
+    fireEvent.change(screen.getByLabelText(/Required Service/i), {
+      target: { value: 'Website Design' },
+    });
+    fireEvent.change(screen.getByLabelText(/Industry/i), {
+      target: { value: 'Healthcare & Dental Clinics' },
+    });
+    fireEvent.change(screen.getByLabelText(/Estimated Budget/i), {
+      target: { value: '₹10,000–₹25,000' },
+    });
+    fireEvent.change(screen.getByLabelText(/Project Timeline/i), {
+      target: { value: '2–4 weeks' },
+    });
+    fireEvent.change(screen.getByLabelText(/Project Details/i), {
+      target: { value: 'Looking for a modern clinic website with WhatsApp appointment requests.' },
+    });
+    fireEvent.click(screen.getByRole('checkbox'));
+
+    fireEvent.click(screen.getByRole('button', { name: /Submit Project Inquiry/i }));
+
+    await waitFor(() => {
+      expect(screen.getByRole('heading', { name: /Inquiry Ready on WhatsApp/i })).toBeInTheDocument();
+    });
+
+    expect(openSpy).toHaveBeenCalledWith(
+      expect.stringContaining('https://wa.me/917982765604?text='),
+      '_blank',
+      'noopener,noreferrer',
+    );
+    const openUrl = decodeURIComponent(openSpy.mock.calls[0][0] as string);
+    expect(openUrl).toContain('Rohan Verma');
+    expect(openUrl).toContain('Verma Dental Clinic');
+    expect(openUrl).toContain('Website Design');
+    expect(screen.getByRole('link', { name: /Open WhatsApp Chat/i })).toBeInTheDocument();
+
+    openSpy.mockRestore();
   });
 });

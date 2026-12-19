@@ -6,7 +6,7 @@ import type {
 } from '@/types';
 
 /**
- * Centralized pricing display configuration for all 42 catalog services.
+ * Centralized pricing display configuration for all 39 catalog services.
  * Update an entry here (mode: 'fixed' | 'starting' and amount: '₹...') when pricing is approved.
  */
 export const SERVICE_PRICING_OVERRIDES: Partial<Record<string, ServicePricingConfig>> = {};
@@ -571,66 +571,6 @@ export const SERVICE_CATEGORIES: ServiceCategoryGroup[] = [
           'Ideal for brick-and-mortar and regional providers',
         ],
         suitableBusinesses: ['Dental clinics', 'Salons', 'Gyms', 'Restaurants', 'Real estate'],
-      },
-      {
-        slug: 'complete-seo',
-        title: 'Complete SEO',
-        iconName: 'BarChart3',
-        shortDescription:
-          'All-in-one ongoing program combining technical, on-page, local, and content SEO.',
-        overview:
-          'A unified SEO engagement covering initial technical audit, keyword mapping, on-page optimization, local signals, and steady content refinements.',
-        included: [
-          'Full technical + on-page + local SEO execution',
-          'Keyword mapping and monthly content guidance',
-          'Search Console & GA4 progress tracking',
-        ],
-        benefits: [
-          'Single cohesive roadmap instead of fragmented fixes',
-          'Consistent improvements aligned with real search behavior',
-          'Transparent reporting without artificial guarantees',
-        ],
-        suitableBusinesses: ['Growth-stage SMBs', 'Multi-service clinics', 'E-commerce brands'],
-      },
-      {
-        slug: 'blog-seo',
-        title: 'Blog SEO',
-        iconName: 'FileEdit',
-        shortDescription:
-          'Structuring articles with search intent, clear headings, internal links, and readability.',
-        overview:
-          'Turn informative articles into steady organic entry points by structuring headlines, FAQs, internal links to service pages, and clean meta summaries.',
-        included: [
-          'Search-intent topic outlines and heading structure',
-          'Internal linking to relevant service & inquiry pages',
-          'Meta title, description, and slug optimization',
-        ],
-        benefits: [
-          'Helps educational content attract relevant prospects',
-          'Builds topical authority naturally over time',
-          'Guides readers from articles to service inquiries',
-        ],
-        suitableBusinesses: ['Education brands', 'Clinics', 'Consultants', 'B2B companies'],
-      },
-      {
-        slug: 'backlink-building',
-        title: 'Backlink Building',
-        iconName: 'Link2',
-        shortDescription:
-          'White-hat outreach and credible citation acquisition focused on genuine relevance.',
-        overview:
-          'Quality-first link acquisition focused on relevant local directories, partner listings, and editorial placements—never automated link farms.',
-        included: [
-          'Competitor backlink gap review',
-          'Curated directory and partner citation submissions',
-          'Editorial outreach guidance for genuine placements',
-        ],
-        benefits: [
-          'Clean, penalty-safe authority growth',
-          'Relevant referral traffic alongside SEO value',
-          'Transparent list of acquired placements',
-        ],
-        suitableBusinesses: ['Established websites', 'B2B firms', 'Regional leaders'],
       },
     ]),
   },

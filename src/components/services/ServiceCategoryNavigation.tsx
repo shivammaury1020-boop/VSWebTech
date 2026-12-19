@@ -13,7 +13,7 @@ export function ServiceCategoryNavigation({
   onSelectCategory,
 }: ServiceCategoryNavigationProps) {
   return (
-    <div className="sticky top-16 z-30 border-b border-[#E5E9E3] bg-[#FFFFFF]/95 backdrop-blur-md sm:top-20">
+    <div className="sticky top-16 z-30 border-y border-white/10 bg-[#080D0B]/90 backdrop-blur-xl sm:top-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           aria-label="Service categories"
@@ -30,14 +30,14 @@ export function ServiceCategoryNavigation({
                 className={cn(
                   'inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold transition-all duration-200 sm:text-sm',
                   isActive
-                    ? 'border-[#153D30] bg-[#153D30] text-[#FFFFFF] shadow-sm'
-                    : 'border-[#E5E9E3] bg-[#F5F7F3] text-[#4B5563] hover:border-[#153D30]/40 hover:text-[#151B18]',
+                    ? 'border-[#B7FF45] bg-[#B7FF45] text-[#080D0B] shadow-[0_0_20px_-6px_rgba(183,255,69,0.65)]'
+                    : 'border-white/10 bg-white/[0.04] text-[#9CA3AF] hover:border-[#20C997]/40 hover:text-[#F5F7F5]',
                 )}
               >
                 <span
                   className={cn(
                     'font-mono text-[11px] font-bold',
-                    isActive ? 'text-[#B8F36A]' : 'text-[#153D30]',
+                    isActive ? 'text-[#080D0B]' : 'text-[#B7FF45]',
                   )}
                 >
                   {category.number}
@@ -47,8 +47,8 @@ export function ServiceCategoryNavigation({
                   className={cn(
                     'rounded-full px-1.5 py-0.5 text-[10px] font-bold',
                     isActive
-                      ? 'bg-white/15 text-[#FFFFFF]'
-                      : 'bg-[#FFFFFF] text-[#4B5563]',
+                      ? 'bg-[#080D0B]/15 text-[#080D0B]'
+                      : 'bg-white/10 text-[#F5F7F5]',
                   )}
                 >
                   {category.services.length}

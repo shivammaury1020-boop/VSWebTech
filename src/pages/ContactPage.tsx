@@ -53,28 +53,36 @@ export function ContactPage() {
         canonicalPath="/contact"
       />
 
-      <section className="bg-[#102D24] py-14 text-[#FFFFFF] sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B8F36A]">
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#080D0B] py-14 text-[#F5F7F5] sm:py-20">
+        <div
+          aria-hidden="true"
+          className="bg-grid-futuristic pointer-events-none absolute inset-0 opacity-70"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 top-0 h-80 w-80 rounded-full bg-[#B7FF45]/12 blur-3xl"
+        />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#B7FF45]">
             START YOUR PROJECT
           </p>
-          <h1 className="mt-3 max-w-3xl font-display text-4xl font-extrabold tracking-tight text-[#FFFFFF] sm:text-5xl">
+          <h1 className="mt-3 max-w-3xl font-display text-4xl font-extrabold tracking-tight text-[#F5F7F5] sm:text-5xl">
             Let&apos;s Build Something Great Together.
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#9CA3AF] sm:text-lg">
             Share your business goals, required service or package, and timeline below. We review every inquiry carefully and respond with clear next steps.
           </p>
         </div>
       </section>
 
-      <section className="bg-[#F5F7F3] py-16 sm:py-20">
+      <section className="bg-[#0A120F] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <aside className="space-y-6 lg:col-span-4">
-            <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-6 shadow-card sm:p-7">
-              <h2 className="font-display text-xl font-bold text-[#151B18]">
+            <div className="glass-panel rounded-2xl p-6 sm:p-7">
+              <h2 className="font-display text-xl font-bold text-[#F5F7F5]">
                 Direct Channels
               </h2>
-              <p className="mt-2 text-sm text-[#4B5563]">
+              <p className="mt-2 text-sm text-[#9CA3AF]">
                 Prefer a quick chat before completing the project brief? Message us on WhatsApp.
               </p>
 
@@ -94,7 +102,7 @@ export function ContactPage() {
                     className="w-full justify-between"
                   >
                     <span>Call {phone.display}</span>
-                    <PhoneCall className="h-4 w-4 text-[#153D30]" aria-hidden="true" />
+                    <PhoneCall className="h-4 w-4 text-[#B7FF45]" aria-hidden="true" />
                   </Button>
                 ))}
                 <Button
@@ -104,15 +112,15 @@ export function ContactPage() {
                   className="w-full justify-between"
                 >
                   <span className="truncate">{siteConfig.contact.email}</span>
-                  <Mail className="h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                  <Mail className="h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                 </Button>
               </div>
 
-              <div className="mt-6 space-y-4 border-t border-[#E5E9E3] pt-5 text-sm">
+              <div className="mt-6 space-y-4 border-t border-white/10 pt-5 text-sm">
                 <div className="flex items-start gap-3">
-                  <PhoneCall className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                  <PhoneCall className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
                       Phone Numbers
                     </p>
                     <div className="mt-1 flex flex-col gap-1">
@@ -120,7 +128,7 @@ export function ContactPage() {
                         <a
                           key={phone.href}
                           href={phone.href}
-                          className="font-semibold text-[#151B18] hover:text-[#153D30] hover:underline"
+                          className="font-semibold text-[#F5F7F5] hover:text-[#B7FF45] hover:underline"
                         >
                           {phone.display}
                         </a>
@@ -130,14 +138,14 @@ export function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
                       Email
                     </p>
                     <a
                       href={`mailto:${siteConfig.contact.email}`}
-                      className="mt-0.5 block break-all font-semibold text-[#151B18] hover:text-[#153D30] hover:underline"
+                      className="mt-0.5 block break-all font-semibold text-[#F5F7F5] hover:text-[#B7FF45] hover:underline"
                     >
                       {siteConfig.contact.email}
                     </a>
@@ -146,26 +154,26 @@ export function ContactPage() {
 
                 <div className="flex items-start gap-3">
                   <MessageCircle
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]"
+                    className="mt-0.5 h-4 w-4 shrink-0 text-[#B7FF45]"
                     aria-hidden="true"
                   />
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
                       Official WhatsApp
                     </p>
-                    <p className="mt-0.5 font-semibold text-[#151B18]">
+                    <p className="mt-0.5 font-semibold text-[#F5F7F5]">
                       {siteConfig.contact.whatsappDisplay}
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#153D30]" aria-hidden="true" />
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#20C997]" aria-hidden="true" />
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
                       Next Steps
                     </p>
-                    <p className="mt-0.5 text-[#4B5563]">
+                    <p className="mt-0.5 text-[#9CA3AF]">
                       Scope review &rarr; tailored proposal &rarr; discovery call.
                     </p>
                   </div>
@@ -173,11 +181,11 @@ export function ContactPage() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-[#E5E9E3] bg-[#FFFFFF] p-5">
+            <div className="glass-panel rounded-2xl p-5">
               <div className="flex items-start gap-2.5">
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#153D30]" aria-hidden="true" />
-                <p className="text-xs leading-relaxed text-[#4B5563]">
-                  Your inquiry details are validated and stored securely in Supabase with Row Level Security. We never share or sell your contact details.
+                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#B7FF45]" aria-hidden="true" />
+                <p className="text-xs leading-relaxed text-[#9CA3AF]">
+                  Your inquiry is validated in your browser and routed directly to our official WhatsApp chat. We never share or sell your contact details.
                 </p>
               </div>
             </div>

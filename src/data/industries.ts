@@ -1,5 +1,75 @@
 import type { IndustryItem } from '@/types';
 
+export interface FlagshipIndustryCard {
+  number: string;
+  slug: string;
+  eyebrow: string;
+  title: string;
+  description: string;
+  imageUrl: string;
+  imageAlt: string;
+  iconName: string;
+  subSectors: string[];
+}
+
+export const FLAGSHIP_INDUSTRIES: FlagshipIndustryCard[] = [
+  {
+    number: '01',
+    slug: 'beauty-salons',
+    eyebrow: 'BEAUTY & WELLNESS',
+    title: 'Beauty & Wellness',
+    description:
+      'Editorial, mobile-first digital experiences engineered to showcase signature treatments and convert bookings.',
+    imageUrl: '/images/project-salon.webp',
+    imageAlt: 'Luxury beauty and salon studio website displayed on a modern desktop monitor',
+    iconName: 'Scissors',
+    subSectors: ['Premium Salons', 'Unisex Salons', 'Beauty Studios'],
+  },
+  {
+    number: '02',
+    slug: 'fitness-healthcare',
+    eyebrow: 'FITNESS & HEALTHCARE',
+    title: 'Fitness & Healthcare',
+    description:
+      'High-trust websites and appointment funnels designed for gyms, fitness clubs, and modern dental clinics.',
+    imageUrl: '/images/project-gym.webp',
+    imageAlt: 'Modern fitness center and healthcare website showcase',
+    iconName: 'Dumbbell',
+    subSectors: ['Premium Gyms', 'Fitness Centers', 'Dental Clinics'],
+  },
+  {
+    number: '03',
+    slug: 'restaurants-hospitality',
+    eyebrow: 'FOOD & HOSPITALITY',
+    title: 'Food & Hospitality',
+    description:
+      'Appetizing digital storefronts, interactive mobile menus, and direct WhatsApp ordering and table inquiries.',
+    imageUrl: '/images/project-restaurant.webp',
+    imageAlt: 'Fine dining restaurant and food brand website displayed on studio screen',
+    iconName: 'UtensilsCrossed',
+    subSectors: [
+      'Premium Restaurants',
+      'Bakeries',
+      'Cake Shops',
+      'Sweet Brands',
+      'Cafes',
+      'Food Brands',
+    ],
+  },
+  {
+    number: '04',
+    slug: 'business-corporate',
+    eyebrow: 'BUSINESS & CORPORATE',
+    title: 'Business & Corporate',
+    description:
+      'Credibility-driven digital flagships built to elevate brand authority and generate qualified client leads.',
+    imageUrl: '/images/project-business.webp',
+    imageAlt: 'Corporate business website showcased on a clean agency desk setup',
+    iconName: 'Briefcase',
+    subSectors: ['Business Websites', 'Company Websites', 'Brand Websites'],
+  },
+];
+
 export const INDUSTRIES: IndustryItem[] = [
   {
     slug: 'healthcare-dental',
@@ -41,12 +111,12 @@ export const INDUSTRIES: IndustryItem[] = [
   },
   {
     slug: 'beauty-salons',
-    name: 'Beauty & Salon Businesses',
-    shortName: 'Beauty & Salons',
+    name: 'Beauty & Wellness',
+    shortName: 'Beauty & Wellness',
     iconName: 'Scissors',
-    tagline: 'Editorial aesthetics and fast mobile booking for salons, spas, and studios.',
+    tagline: 'Editorial aesthetics and fast mobile booking for premium salons, unisex salons, and beauty studios.',
     heroSummary:
-      'Most beauty and salon discovery happens on mobile devices. We create visually refined, fast-loading websites that showcase your signature services and turn Instagram or search visitors into booked appointments.',
+      'Most beauty and salon discovery happens on mobile devices. We create visually refined, fast-loading websites for premium salons, unisex salons, and beauty studios that turn visitors into booked appointments.',
     challenges: [
       'Relying solely on social media profiles without a structured service menu',
       'PDF menus that are unreadable on smartphones',
@@ -106,6 +176,44 @@ export const INDUSTRIES: IndustryItem[] = [
     ],
   },
   {
+    slug: 'fitness-healthcare',
+    name: 'Fitness & Healthcare',
+    shortName: 'Fitness & Healthcare',
+    iconName: 'Dumbbell',
+    tagline: 'High-trust websites and inquiry funnels for premium gyms, fitness centers, and dental clinics.',
+    heroSummary:
+      'From high-energy gyms and fitness centers to calm, patient-first dental clinics, we design mobile-ready websites that explain programs or treatments clearly and turn local traffic into booked visits.',
+    challenges: [
+      'Outdated pages that fail to build immediate trust for clinics or coaching studios',
+      'Unclear membership tiers, class tracks, or treatment explanations on mobile',
+      'Slow phone-only booking workflows that miss after-hours inquiries',
+    ],
+    recommendedFeatures: [
+      'Treatment, program, and coaching track breakdowns',
+      'Mobile-first appointment or trial-pass request forms',
+      'Direct WhatsApp reception & front-desk routing',
+      'Clear location, timings, and patient/member FAQs',
+    ],
+    solutions: [
+      'Dental Clinic & Healthcare Website Design',
+      'Premium Gym & Fitness Center Membership Pages',
+      'WhatsApp & Local SEO Lead Generation',
+    ],
+    demoProjectSlug: 'apex-kinetic-fitness-landing',
+    faqs: [
+      {
+        question: 'Can visitors request a gym trial pass or dental consultation directly?',
+        answer:
+          'Yes. Every page includes structured inquiry forms and pre-filled WhatsApp actions tailored to your front desk.',
+      },
+      {
+        question: 'Do you support individual treatment or fitness program pages?',
+        answer:
+          'Yes. Dedicated service pages improve visitor clarity and strengthen local search rankings.',
+      },
+    ],
+  },
+  {
     slug: 'fitness-wellness',
     name: 'Fitness & Wellness',
     shortName: 'Fitness & Wellness',
@@ -140,12 +248,12 @@ export const INDUSTRIES: IndustryItem[] = [
   },
   {
     slug: 'restaurants-hospitality',
-    name: 'Restaurants & Hospitality',
-    shortName: 'Restaurants & Hospitality',
+    name: 'Food & Hospitality',
+    shortName: 'Food & Hospitality',
     iconName: 'UtensilsCrossed',
-    tagline: 'Appetizing digital experiences, mobile menus, and direct reservation inquiries.',
+    tagline: 'Appetizing websites for premium restaurants, bakeries, cake shops, sweet brands, cafes, and food brands.',
     heroSummary:
-      'Diners and travelers check menus, ambiance, and location on their phones before stepping through the door. We build fast hospitality websites that put your experience and direct inquiries front and center.',
+      'Guests and food lovers explore menus, ambiance, and custom orders on their phones first. We build fast digital experiences for premium restaurants, bakeries, cake shops, sweet brands, cafes, and food brands.',
     challenges: [
       'Pinch-to-zoom PDF menus that frustrate mobile guests',
       'Heavy reliance on third-party aggregators for brand discovery',
@@ -234,6 +342,44 @@ export const INDUSTRIES: IndustryItem[] = [
         question: 'Can inquiries tag which course a student is asking about?',
         answer:
           'Yes. Forms and WhatsApp links can pre-fill the selected course or program automatically.',
+      },
+    ],
+  },
+  {
+    slug: 'business-corporate',
+    name: 'Business & Corporate',
+    shortName: 'Business & Corporate',
+    iconName: 'Briefcase',
+    tagline: 'Authoritative business websites, company websites, and brand websites engineered to convert.',
+    heroSummary:
+      'Decision-makers judge credibility within seconds of visiting your site. We design and engineer bespoke business websites, company websites, and brand websites that articulate your value clearly and capture qualified leads.',
+    challenges: [
+      'Generic templates that blend in with competitors and fail to communicate brand authority',
+      'Confusing service navigation and weak calls to action on mobile devices',
+      'Missing technical SEO structure and slow loading speeds',
+    ],
+    recommendedFeatures: [
+      'Clear company positioning, capabilities, and case study architecture',
+      'High-converting inquiry forms and instant WhatsApp routing',
+      'Technical SEO schema markup and clean semantic HTML',
+      'Responsive typography across mobile, tablet, and widescreen desktops',
+    ],
+    solutions: [
+      'Custom Business & Company Website Development',
+      'Brand Flagship Design & UI/UX Refresh',
+      'Technical SEO & Analytics Foundation',
+    ],
+    demoProjectSlug: 'meridian-corporate-advisory',
+    faqs: [
+      {
+        question: 'Can you redesign an existing company website without losing search rankings?',
+        answer:
+          'Yes. We preserve URL structures or map clean redirects alongside updated metadata and canonical tags.',
+      },
+      {
+        question: 'Do you build custom-coded websites rather than generic templates?',
+        answer:
+          'Yes. Every business and brand website is crafted around your positioning, audience, and conversion goals.',
       },
     ],
   },

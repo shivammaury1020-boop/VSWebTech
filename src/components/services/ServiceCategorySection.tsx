@@ -24,24 +24,24 @@ export function ServiceCategorySection({
       id={`category-${category.id}`}
       data-category-id={category.id}
       className={cn(
-        'scroll-mt-36 border-b border-[#E5E9E3] py-16 sm:py-20',
-        isAlternate ? 'bg-[#F5F7F3]' : 'bg-[#FFFFFF]',
+        'scroll-mt-36 border-b border-white/10 py-16 sm:py-20',
+        isAlternate ? 'bg-[#0A120F]' : 'bg-[#080D0B]',
       )}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-4 border-b border-[#E5E9E3] pb-8 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-8 md:flex-row md:items-end">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#153D30]/15 bg-[#153D30]/5 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#153D30]">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#B7FF45]/25 bg-[#10251D]/70 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#B7FF45]">
               <span>Category {category.number}</span>
               <span>&bull;</span>
               <span>{category.services.length} Services</span>
             </div>
-            <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-[#151B18] sm:text-3xl lg:text-4xl">
+            <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-[#F5F7F5] sm:text-3xl lg:text-4xl">
               {category.title}
             </h2>
           </div>
 
-          <p className="max-w-md text-sm leading-relaxed text-[#4B5563] sm:text-base">
+          <p className="max-w-md text-sm leading-relaxed text-[#9CA3AF] sm:text-base">
             {category.description}
           </p>
         </div>

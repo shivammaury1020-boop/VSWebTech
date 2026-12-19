@@ -26,10 +26,10 @@ function renderServicesRoute(initialEntry = '/services') {
 }
 
 describe('VS WebTech 3D Services Catalog & Flows', () => {
-  it('defines 5 categories and all 42 services with Request a Quote defaults', () => {
+  it('defines 5 categories and all 39 services with Request a Quote defaults', () => {
     expect(SERVICE_CATEGORIES).toHaveLength(5);
-    expect(ALL_CATALOG_SERVICES).toHaveLength(42);
-    expect(SERVICE_CATEGORIES.map((c) => c.services.length)).toEqual([9, 7, 9, 10, 7]);
+    expect(ALL_CATALOG_SERVICES).toHaveLength(39);
+    expect(SERVICE_CATEGORIES.map((c) => c.services.length)).toEqual([9, 7, 6, 10, 7]);
 
     for (const svc of ALL_CATALOG_SERVICES) {
       expect(formatServicePricingLabel(svc.pricing)).toEqual({
@@ -48,7 +48,7 @@ describe('VS WebTech 3D Services Catalog & Flows', () => {
     });
   });
 
-  it('renders ServicesPage hero, all 5 category tabs, all 42 service cards, and bottom CTA', () => {
+  it('renders ServicesPage hero, all 5 category tabs, all 39 service cards, and bottom CTA', () => {
     renderServicesRoute('/services');
 
     expect(
@@ -70,7 +70,11 @@ describe('VS WebTech 3D Services Catalog & Flows', () => {
     expect(screen.getByRole('button', { name: 'WhatsApp Integration' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'YouTube Thumbnail' })).toBeInTheDocument();
 
-    expect(screen.getAllByText('Get This Service')).toHaveLength(42);
+    expect(screen.queryByRole('button', { name: 'Complete SEO' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Blog SEO' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Backlink Building' })).not.toBeInTheDocument();
+
+    expect(screen.getAllByText('Get This Service')).toHaveLength(39);
     expect(
       screen.getByRole('heading', { name: /Looking for Something Different\?/i }),
     ).toBeInTheDocument();

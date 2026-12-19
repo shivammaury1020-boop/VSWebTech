@@ -94,7 +94,7 @@ export function ServicesPage() {
   return (
     <PageTransition>
       <Seo
-        title="Services — 42 Digital Solutions Across 5 Categories | VS WebTech"
+        title="Services — 39 Digital Solutions Across 5 Categories | VS WebTech"
         description="Explore VS WebTech's complete digital services across Website Design & Development, Google Business Profile, SEO Services, Website Maintenance, and Social Media & Digital Marketing."
         canonicalPath="/services"
         structuredData={servicesSchema}

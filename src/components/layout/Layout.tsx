@@ -23,10 +23,10 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [location.pathname, location.search, location.hash]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFFFFF] text-[#4B5563]">
+    <div className="relative flex min-h-screen flex-col bg-[#080D0B] text-[#9CA3AF]">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[#153D30] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[#B7FF45] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#080D0B]"
       >
         Skip to main content
       </a>
