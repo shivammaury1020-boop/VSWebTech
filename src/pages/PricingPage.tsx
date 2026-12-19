@@ -10,15 +10,39 @@ import {
   OPTIONAL_ADDONS,
   PRICING_COMPARISON_ROWS,
   PRICING_SETTINGS,
+  PRICING_TIERS,
 } from '@/data/pricing';
+import { buildBreadcrumbSchema, buildFaqSchema, buildOrganizationSchema } from '@/lib/schema';
 
 export function PricingPage() {
+  const pricingSchema = [
+    buildBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Pricing', path: '/pricing' },
+    ]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'OfferCatalog',
+      name: 'VS WebTech Website Packages',
+      provider: buildOrganizationSchema(),
+      itemListElement: PRICING_TIERS.map((tier) => ({
+        '@type': 'Offer',
+        name: tier.name,
+        description: tier.tagline,
+        priceCurrency: 'INR',
+        price: tier.price.replace(/[^\d]/g, ''),
+      })),
+    },
+    buildFaqSchema(HOME_FAQS),
+  ];
+
   return (
     <PageTransition>
       <Seo
         title="Pricing — Basic, Premium & Advanced Website Packages | VS WebTech"
         description="Transparent website packages starting at ₹10,000 for Basic Website, ₹15,000 for Premium Website, and ₹25,000 for Advanced Website."
         canonicalPath="/pricing"
+        structuredData={pricingSchema}
       />
 
       {/* Futuristic Header Banner */}

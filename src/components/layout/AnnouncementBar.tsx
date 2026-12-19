@@ -33,7 +33,7 @@ export function AnnouncementBar() {
           type="button"
           onClick={() => setDismissed(true)}
           aria-label="Dismiss announcement"
-          className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-white/60 transition-colors hover:bg-white/10 hover:text-white"
+          className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-[#9CA3AF] transition-colors hover:bg-white/10 hover:text-white"
         >
           <X className="h-4 w-4" aria-hidden="true" />
         </button>

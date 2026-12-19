@@ -7,6 +7,7 @@ import { PageTransition, Tilt3DCard } from '@/components/ui/MotionPrimitives';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { siteConfig } from '@/config/site';
 import { PROCESS_STEPS, WHY_CHOOSE_STRENGTHS } from '@/data/process';
+import { buildBreadcrumbSchema, buildOrganizationSchema } from '@/lib/schema';
 
 export function AboutPage() {
   const coreValues = [
@@ -36,12 +37,21 @@ export function AboutPage() {
     },
   ];
 
+  const aboutSchema = [
+    buildOrganizationSchema(),
+    buildBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'About', path: '/about' },
+    ]),
+  ];
+
   return (
     <PageTransition>
       <Seo
-        title="About VS WebTech — Futuristic 3D Digital Agency"
-        description="Learn about VS WebTech, our mission, vision, working process, and why businesses partner with us."
+        title="About VS WebTech — Digital Agency in Delhi, India"
+        description="Learn about VS WebTech, our mission, vision, working process, and why businesses in Delhi and across India partner with us."
         canonicalPath="/about"
+        structuredData={aboutSchema}
       />
 
       <section className="relative overflow-hidden border-b border-white/10 bg-[#080D0B] py-16 text-[#F5F7F5] sm:py-24">

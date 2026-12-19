@@ -21,6 +21,7 @@ import { HOME_FAQS } from '@/data/faqs';
 import { WHY_CHOOSE_STRENGTHS } from '@/data/process';
 import { PROJECTS } from '@/data/projects';
 import { HOME_SERVICES } from '@/data/services';
+import { buildFaqSchema, buildOrganizationSchema, buildWebSiteSchema } from '@/lib/schema';
 import type { TestimonialItem } from '@/types';
 
 const STRENGTH_ICONS = [Palette, Code2, Smartphone, ShieldCheck] as const;
@@ -66,22 +67,19 @@ export function HomePage() {
   const verifiedStats = siteConfig.verifiedStats.filter((item) => item.verified);
   const showVerifiedStats = siteConfig.features.enableStats && verifiedStats.length > 0;
 
-  const organizationSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: siteConfig.brand.name,
-    url: siteConfig.brand.siteUrl,
-    description: siteConfig.brand.heroSupportingCopy,
-    ...(siteConfig.contact.email ? { email: siteConfig.contact.email } : {}),
-  };
+  const homeStructuredData = [
+    buildOrganizationSchema(),
+    buildWebSiteSchema(),
+    buildFaqSchema(HOME_FAQS),
+  ];
 
   return (
     <PageTransition>
       <Seo
-        title="VS WebTech — Building Digital Experiences That Move Businesses Forward"
+        title="VS WebTech — Web Design & Digital Agency in Delhi, India"
         description={siteConfig.brand.heroSupportingCopy}
         canonicalPath="/"
-        structuredData={organizationSchema}
+        structuredData={homeStructuredData}
       />
 
       {/* Section 1: Cinematic Futuristic 3D Hero */}

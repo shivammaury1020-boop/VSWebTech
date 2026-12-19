@@ -1,0 +1,28 @@
+# VS WebTech — Digital Agency (Delhi, India)
+
+> VS WebTech is a full-service web design and digital agency based in Delhi, India, building fast, mobile-first, conversion-focused websites and digital experiences for businesses.
+
+## Official Contact
+- Website: https://vs-web-tech.vercel.app/
+- Email: vswebtech1@gmail.com
+- Phone: +91 7982765604, +91 8882735238
+- WhatsApp: +91 7982765604
+- Location: Delhi, India
+
+## Primary Pages
+- [Home](https://vs-web-tech.vercel.app/): Agency overview, 3D showcase, core services, portfolio, industries, pricing, FAQs, and contact channels.
+- [Services](https://vs-web-tech.vercel.app/services): 39 specialized digital services across 5 categories (Website Design & Development, Google Business Profile, SEO Services, Website Maintenance & Other Services, Social Media & Digital Marketing).
+- [Portfolio](https://vs-web-tech.vercel.app/portfolio): Demo projects and interactive case studies across Beauty & Lifestyle, E-commerce, Food & Beverage, Business, Healthcare, and Real Estate.
+- [Industries](https://vs-web-tech.vercel.app/industries): Dedicated industry landing pages for Premium Salons, Gyms & Fitness Centers, Dental Clinics, Premium Restaurants, Bakeries, Cake Shops, Sweet Brands, Cafes, Food Brands, Interior Design, Real Estate, Education, and Professional Services.
+- [Pricing](https://vs-web-tech.vercel.app/pricing): Transparent project packages — Basic Website (₹10,000), Premium Website (₹15,000), and Advanced Website (₹25,000). Additional domain, hosting, and third-party services are subject to project requirements.
+- [Blog](https://vs-web-tech.vercel.app/blog): Guides on website design, salon, gym, dental clinic, restaurant, e-commerce development, and SEO/AEO/GEO strategy.
+- [About](https://vs-web-tech.vercel.app/about): Agency mission, vision, working process, and core principles.
+- [Contact](https://vs-web-tech.vercel.app/contact): Validated project inquiry form and direct WhatsApp, phone, and email channels.
+
+## Live Demo Showcases (Clearly Labeled Demo Projects)
+- [Aura Majesty Studio](https://aura-123.vercel.app/) — Beauty & Lifestyle – Premium Unisex Salon
+- [O DRYFRUITO](https://tiny-dusk-0d5a21.netlify.app/) — E-commerce – Food & Gifting
+- [The Bake House](https://wondrous-gingersnap-35c437.netlify.app/) — Food & Beverage – Bakery & Cake Shop
+- [Mahi Interior](https://boisterous-taffy-6302ad.netlify.app/) — Business – Interior Design & Architecture
+- [Bihar Zaika](https://gorgeous-cobbler-e9db90.netlify.app/) — Food & Beverage – Traditional Food Brand
+- [The Studio by Srishti](https://quiet-meerkat-4e2110.netlify.app/#/client/the-studio-by-srishti) — Beauty & Lifestyle – Premium Salon

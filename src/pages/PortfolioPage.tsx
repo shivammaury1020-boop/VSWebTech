@@ -3,14 +3,23 @@ import { FeaturedProjectsSection } from '@/components/sections/FeaturedProjectsS
 import { FinalCtaSection } from '@/components/sections/FinalCtaSection';
 import { PageTransition } from '@/components/ui/MotionPrimitives';
 import { PROJECTS } from '@/data/projects';
+import { buildBreadcrumbSchema } from '@/lib/schema';
 
 export function PortfolioPage() {
+  const portfolioSchema = [
+    buildBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Portfolio', path: '/portfolio' },
+    ]),
+  ];
+
   return (
     <PageTransition>
       <Seo
-        title="Portfolio — Websites That Make an Impact"
-        description="Explore VS WebTech's demo websites across dental clinics, salons, interior design, gyms, restaurants, e-commerce, education, and corporate business."
+        title="Portfolio — Websites That Make an Impact | VS WebTech"
+        description="Explore VS WebTech's demo websites across salons, e-commerce, bakeries, interior architecture, food brands, dental clinics, and corporate business."
         canonicalPath="/portfolio"
+        structuredData={portfolioSchema}
       />
 
       <section className="relative overflow-hidden border-b border-white/10 bg-[#080D0B] py-16 text-[#F5F7F5] sm:py-24">

@@ -416,6 +416,186 @@ export const INDUSTRIES: IndustryItem[] = [
       },
     ],
   },
+  {
+    slug: 'bakeries',
+    name: 'Bakeries & Artisan Bakehouses',
+    shortName: 'Bakeries',
+    iconName: 'UtensilsCrossed',
+    tagline: 'Appetizing bakery websites in Delhi, India built for daily menus and custom orders.',
+    heroSummary:
+      'Customers searching for fresh breads, pastries, and artisan bakes in Delhi decide with their eyes first. We design mobile-friendly bakery websites featuring daily bake menus, gifting boxes, and instant WhatsApp order inquiries.',
+    challenges: [
+      'Relying solely on third-party delivery apps with high commission fees',
+      'Outdated PDF menus that are hard to browse on smartphones',
+      'Missing local search visibility for neighborhood bakery searches in Delhi',
+    ],
+    recommendedFeatures: [
+      'Visual product showcase for breads, pastries, brownies, and cookies',
+      'Direct WhatsApp pre-order and bulk party box inquiries',
+      'Store hours, Google Maps integration, and local SEO structure',
+      'Festive hamper and seasonal menu highlights',
+    ],
+    solutions: [
+      'Artisan Bakery Website Design & Development',
+      'Local SEO & Google Business Profile Optimization',
+      'Direct WhatsApp Order & Inquiry Workflows',
+    ],
+    demoProjectSlug: 'the-bake-house',
+    faqs: [
+      {
+        question: 'Can customers order or enquire about bulk bakery boxes on WhatsApp?',
+        answer:
+          'Yes. Every product category and inquiry button can route pre-filled item details directly to your WhatsApp business number.',
+      },
+      {
+        question: 'Do you optimize bakery websites for local Delhi searches?',
+        answer:
+          'Yes. We structure headings, metadata, and Google Business Profile alignment so nearby customers can find your bakehouse easily.',
+      },
+    ],
+  },
+  {
+    slug: 'cake-shops',
+    name: 'Cake Shops & Custom Patisseries',
+    shortName: 'Cake Shops',
+    iconName: 'UtensilsCrossed',
+    tagline: 'Custom cake showcase and celebration inquiry websites for cake shops in Delhi, India.',
+    heroSummary:
+      'Birthday, wedding, and anniversary cake buyers want to browse your signature designs, flavor options, and customization process quickly. We build high-converting cake shop websites that turn social and search visitors into custom cake enquiries.',
+    challenges: [
+      'Losing custom cake inquiries in crowded Instagram DMs without structured details',
+      'No dedicated gallery for themed, tiered, and eggless cake collections',
+      'Slow-loading image pages on mobile networks',
+    ],
+    recommendedFeatures: [
+      'Filterable gallery for wedding, birthday, and designer cakes',
+      'Custom cake enquiry form capturing date, weight, flavor, and theme',
+      'Instant WhatsApp photo-reference sharing flow',
+      'Optimized 16:10 and square photography loading',
+    ],
+    solutions: [
+      'Custom Cake Shop Website & Gallery Design',
+      'Structured Celebration Enquiry & WhatsApp Handoff',
+      'Speed & Mobile Image Optimization',
+    ],
+    demoProjectSlug: 'the-bake-house',
+    faqs: [
+      {
+        question: 'Can our website collect cake weight, flavor, and delivery date upfront?',
+        answer:
+          'Yes. We include structured inquiry fields so your team receives complete custom cake specifications before replying.',
+      },
+      {
+        question: 'Can we showcase eggless and dietary-friendly cake categories?',
+        answer:
+          'Yes. Categories and badges can clearly highlight eggless, sugar-free, or custom dietary options.',
+      },
+    ],
+  },
+  {
+    slug: 'sweet-brands',
+    name: 'Sweet Brands & Mithai Houses',
+    shortName: 'Sweet Brands',
+    iconName: 'UtensilsCrossed',
+    tagline: 'Heritage mithai and festive gifting storefronts for sweet brands in Delhi, India.',
+    heroSummary:
+      'Modern sweet brands and mithai houses need digital storefronts that honor traditional craftsmanship while simplifying corporate and festive gifting orders across Delhi NCR and India.',
+    challenges: [
+      'Handling high-volume Diwali, wedding, and corporate gifting inquiries manually',
+      'Outdated websites that do not reflect premium packaging and hygiene standards',
+      'Difficulty showcasing regional specialties and gift box assortments clearly',
+    ],
+    recommendedFeatures: [
+      'Curated festive hamper and corporate gifting catalog pages',
+      'Shelf-life, ingredients, and packaging disclosures per product',
+      'Bulk order and wedding bhaji inquiry forms with WhatsApp routing',
+      'E-commerce storefront or catalog-to-WhatsApp checkout',
+    ],
+    solutions: [
+      'Sweet Brand & Festive Gifting Storefront Design',
+      'E-commerce & Bulk Inquiry Architecture',
+      'Local & National SEO Foundations',
+    ],
+    demoProjectSlug: 'bihar-zaika',
+    faqs: [
+      {
+        question: 'Can you build a dedicated corporate and wedding gifting inquiry flow?',
+        answer:
+          'Yes. We design dedicated gifting sections with quantity ranges, box customization notes, and instant WhatsApp follow-up.',
+      },
+      {
+        question: 'Do you support both catalog websites and full online stores?',
+        answer:
+          'Yes. You can start with a WhatsApp-enabled product catalog or launch a complete e-commerce storefront.',
+      },
+    ],
+  },
+  {
+    slug: 'cafes',
+    name: 'Cafes & Specialty Coffee Studios',
+    shortName: 'Cafes',
+    iconName: 'UtensilsCrossed',
+    tagline: 'Atmospheric cafe websites in Delhi, India designed for footfall and menu discovery.',
+    heroSummary:
+      'Specialty cafes and coffee studios thrive on ambience, signature brews, and community. We craft responsive cafe websites that bring your space, menu, and location details online cleanly.',
+    challenges: [
+      'Visitors unable to check coffee menus, brunch timings, or seating details quickly',
+      'Reliance on social profiles without a searchable Google presence',
+      'Cluttered menus that look poor on mobile devices',
+    ],
+    recommendedFeatures: [
+      'Clean mobile-first beverage, brunch, and dessert menus',
+      'Ambience photography and location/directions integration',
+      'Private event, workshop, or table reservation inquiries',
+      'Local SEO aligned with Google Business Profile',
+    ],
+    solutions: [
+      'Modern Cafe Website Design & Menu UX',
+      'Google Business Profile & Local SEO',
+      'Mobile Performance Optimization',
+    ],
+    demoProjectSlug: 'saffron-ember-restaurant-demo',
+    faqs: [
+      {
+        question: 'Can we update seasonal drinks and brunch specials easily?',
+        answer:
+          'Yes. Menu sections are structured cleanly so seasonal items and pricing can be updated without redesigning the layout.',
+      },
+    ],
+  },
+  {
+    slug: 'food-brands',
+    name: 'Food Brands & D2C Packaged Foods',
+    shortName: 'Food Brands',
+    iconName: 'UtensilsCrossed',
+    tagline: 'Conversion-focused D2C websites for regional and packaged food brands in Delhi, India.',
+    heroSummary:
+      'Packaged food, dry fruit, spice, and regional delicacy brands need digital storefronts that communicate authenticity, FSSAI/ingredient transparency, and effortless ordering across Delhi and pan-India.',
+    challenges: [
+      'Low margins on third-party marketplaces and lack of direct customer relationships',
+      'Difficulty communicating brand story, sourcing, and regional authenticity',
+      'Slow or confusing mobile product browsing and checkout flows',
+    ],
+    recommendedFeatures: [
+      'Collection-based product catalog with pack-size and gifting options',
+      'Brand story, sourcing transparency, and preparation highlights',
+      'Direct WhatsApp ordering or full e-commerce cart integration',
+      'Structured product and FAQ schema for search visibility',
+    ],
+    solutions: [
+      'D2C Food Brand Storefront & Catalog Development',
+      'E-commerce & WhatsApp Ordering Integration',
+      'SEO & Content Marketing Architecture',
+    ],
+    demoProjectSlug: 'o-dryfruito',
+    faqs: [
+      {
+        question: 'Can a food brand start with WhatsApp ordering and upgrade to full e-commerce later?',
+        answer:
+          'Yes. Our modular architecture supports catalog-to-WhatsApp ordering first and seamless expansion to full payment-enabled e-commerce.',
+      },
+    ],
+  },
 ];
 
 export function getIndustryBySlug(slug: string): IndustryItem | undefined {

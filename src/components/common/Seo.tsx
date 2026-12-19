@@ -6,6 +6,7 @@ interface SeoProps {
   description: string;
   canonicalPath: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
   noindex?: boolean;
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
 }
@@ -35,6 +36,7 @@ export function Seo({
   description,
   canonicalPath,
   ogType = 'website',
+  ogImage = '/images/hero-studio-bg.webp',
   noindex = false,
   structuredData,
 }: SeoProps) {
@@ -42,17 +44,34 @@ export function Seo({
   const baseUrl = siteConfig.brand.siteUrl.replace(/\/+$/, '');
   const normalizedPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
   const canonicalUrl = `${baseUrl}${normalizedPath}`;
+  const resolvedImageUrl = ogImage.startsWith('http')
+    ? ogImage
+    : `${baseUrl}${ogImage.startsWith('/') ? ogImage : `/${ogImage}`}`;
 
   useEffect(() => {
     document.title = fullTitle;
     upsertMetaTag('name', 'description', description);
-    upsertMetaTag('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow');
+    upsertMetaTag(
+      'name',
+      'robots',
+      noindex
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+    );
 
     if (siteConfig.analytics.gscVerificationToken) {
       upsertMetaTag(
         'name',
         'google-site-verification',
         siteConfig.analytics.gscVerificationToken,
+      );
+    }
+
+    if (siteConfig.analytics.bingVerificationToken) {
+      upsertMetaTag(
+        'name',
+        'msvalidate.01',
+        siteConfig.analytics.bingVerificationToken,
       );
     }
 
@@ -63,10 +82,13 @@ export function Seo({
     upsertMetaTag('property', 'og:type', ogType);
     upsertMetaTag('property', 'og:url', canonicalUrl);
     upsertMetaTag('property', 'og:site_name', siteConfig.brand.name);
+    upsertMetaTag('property', 'og:locale', 'en_IN');
+    upsertMetaTag('property', 'og:image', resolvedImageUrl);
 
     upsertMetaTag('name', 'twitter:card', 'summary_large_image');
     upsertMetaTag('name', 'twitter:title', fullTitle);
     upsertMetaTag('name', 'twitter:description', description);
+    upsertMetaTag('name', 'twitter:image', resolvedImageUrl);
 
     const scriptId = 'vs-webtech-jsonld';
     const existingScript = document.getElementById(scriptId);
@@ -88,7 +110,7 @@ export function Seo({
         cleanupScript.remove();
       }
     };
-  }, [canonicalUrl, description, fullTitle, noindex, ogType, structuredData]);
+  }, [canonicalUrl, description, fullTitle, noindex, ogType, resolvedImageUrl, structuredData]);
 
   return null;
 }

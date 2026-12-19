@@ -25,16 +25,19 @@ export function ProjectMockupPreview({
           <img
             src={project.imageUrl}
             alt={project.imageAlt}
+            width={960}
+            height={600}
             loading="lazy"
+            decoding="async"
             className="aspect-[16/10] w-full object-cover"
           />
           <div className="p-4">
             <span className="inline-block rounded-full border border-[#20C997]/30 bg-[#10251D] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#20C997]">
               {project.category}
             </span>
-            <h4 className="mt-2 font-display text-sm font-bold text-[#F5F7F5]">
+            <h3 className="mt-2 font-display text-sm font-bold text-[#F5F7F5]">
               {project.mockupMeta.headline}
-            </h4>
+            </h3>
             <p className="mt-1.5 text-xs leading-relaxed text-[#9CA3AF]">
               {project.mockupMeta.subheadline}
             </p>
@@ -67,7 +70,10 @@ export function ProjectMockupPreview({
       <img
         src={project.imageUrl}
         alt={project.imageAlt}
+        width={960}
+        height={600}
         loading={mode === 'desktop' ? 'eager' : 'lazy'}
+        decoding="async"
         className={cn(
           'w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]',
           mode === 'desktop' ? 'aspect-[16/9]' : 'aspect-[16/10]',

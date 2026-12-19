@@ -187,3 +187,33 @@ export interface InquiryFormPayload {
   websiteHoneypot?: string;
   source?: string;
 }
+
+export type BlogCategory =
+  | 'Website Design & Development'
+  | 'Salon Website Development'
+  | 'Gym Website Development'
+  | 'Dental Clinic Website Development'
+  | 'Restaurant Website Development'
+  | 'E-commerce Website Development'
+  | 'SEO and Digital Marketing';
+
+export interface BlogPostSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  category: BlogCategory;
+  excerpt: string;
+  readingTime: string;
+  publishedAt: string;
+  imageUrl: string;
+  imageAlt: string;
+  relatedServiceSlug: string;
+  relatedIndustrySlug?: string;
+  sections: BlogPostSection[];
+  faqs: ServiceFaq[];
+}

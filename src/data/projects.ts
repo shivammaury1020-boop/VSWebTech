@@ -26,7 +26,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-aura-majesty.png',
+    imageUrl: '/images/demo-aura-majesty.webp',
     imageAlt: 'Desktop preview of Aura Majesty Studio premium unisex salon website',
     shortOverview:
       'Premium salon website featuring hair, beauty, grooming services, transformations and appointment booking.',
@@ -57,7 +57,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Desktop Preview',
         caption: 'Full-width editorial hero and service navigation.',
-        imageUrl: '/images/demo-aura-majesty.png',
+        imageUrl: '/images/demo-aura-majesty.webp',
       },
     ],
   },
@@ -71,7 +71,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-o-dryfruito.png',
+    imageUrl: '/images/demo-o-dryfruito.webp',
     imageAlt: 'Desktop preview of O DRYFRUITO luxury dry fruits and gifting e-commerce website',
     shortOverview:
       'Luxury dry fruits and gifting storefront featuring curated collections, product cards and shopping experience.',
@@ -102,7 +102,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Storefront Preview',
         caption: 'Luxury gifting showcase and product merchandising.',
-        imageUrl: '/images/demo-o-dryfruito.png',
+        imageUrl: '/images/demo-o-dryfruito.webp',
       },
     ],
   },
@@ -116,7 +116,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-the-bake-house.png',
+    imageUrl: '/images/demo-the-bake-house.webp',
     imageAlt: 'Desktop preview of The Bake House artisan bakery and cake shop website',
     shortOverview:
       'Premium artisan bakery website featuring handcrafted cakes, brownies, cookies, chocolates and custom cake enquiries.',
@@ -147,7 +147,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Bakery Preview',
         caption: 'Warm artisan bakery layout with signature product highlights.',
-        imageUrl: '/images/demo-the-bake-house.png',
+        imageUrl: '/images/demo-the-bake-house.webp',
       },
     ],
   },
@@ -161,7 +161,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-mahi-interior.png',
+    imageUrl: '/images/demo-mahi-interior.webp',
     imageAlt: 'Desktop preview of Mahi Interior design and architecture website',
     shortOverview:
       'Premium interior architecture website featuring residential interiors, 3D visualizations, project galleries and consultation enquiries.',
@@ -192,7 +192,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Architecture Preview',
         caption: 'Editorial interior design showcase and gallery.',
-        imageUrl: '/images/demo-mahi-interior.png',
+        imageUrl: '/images/demo-mahi-interior.webp',
       },
     ],
   },
@@ -206,7 +206,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-bihar-zaika.png',
+    imageUrl: '/images/demo-bihar-zaika.webp',
     imageAlt: 'Desktop preview of Bihar Zaika traditional food brand website',
     shortOverview:
       'Traditional Bihari food brand website featuring regional products, product collections, festival gifting and WhatsApp ordering.',
@@ -237,7 +237,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Brand Preview',
         caption: 'Traditional food catalog and festive gifting showcase.',
-        imageUrl: '/images/demo-bihar-zaika.png',
+        imageUrl: '/images/demo-bihar-zaika.webp',
       },
     ],
   },
@@ -251,7 +251,7 @@ export const PROJECTS: ProjectItem[] = [
     projectType: 'demo',
     featured: true,
     published: true,
-    imageUrl: '/images/demo-the-studio-by-srishti.png',
+    imageUrl: '/images/demo-the-studio-by-srishti.webp',
     imageAlt: 'Desktop preview of The Studio by Srishti luxury salon website',
     shortOverview:
       'Luxury salon website featuring services, specialists, appointment booking, gallery and salon branding.',
@@ -282,7 +282,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         label: 'Live Salon Preview',
         caption: 'Luxury salon branding, services, and booking experience.',
-        imageUrl: '/images/demo-the-studio-by-srishti.png',
+        imageUrl: '/images/demo-the-studio-by-srishti.webp',
       },
     ],
   },

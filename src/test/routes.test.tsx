@@ -3,6 +3,8 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import { Layout } from '@/components/layout/Layout';
 import { AboutPage } from '@/pages/AboutPage';
+import { BlogPage } from '@/pages/BlogPage';
+import { BlogPostPage } from '@/pages/BlogPostPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { HomePage } from '@/pages/HomePage';
 import { IndustriesPage } from '@/pages/IndustriesPage';
@@ -30,6 +32,8 @@ function renderRoute(initialEntry: string) {
           <Route path="/industries" element={<IndustriesPage />} />
           <Route path="/industries/:slug" element={<IndustryDetailPage />} />
           <Route path="/pricing" element={<PricingPage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route path="/terms" element={<TermsPage />} />
@@ -188,6 +192,34 @@ describe('VS WebTech redesigned pages & flows', () => {
 
     renderRoute('/non-existent-route');
     expect(screen.getByRole('heading', { name: 'Page Not Found' })).toBeInTheDocument();
+  });
+
+  it('renders Blog, BlogPost, and Delhi-targeted food & hospitality industry pages with JSON-LD schema', () => {
+    renderRoute('/blog');
+    expect(
+      screen.getByRole('heading', { name: /Web Engineering, Industry UX & Search Strategy\./i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/How Modern Website Design & Development Helps Delhi Businesses Convert More Leads/i),
+    ).toBeInTheDocument();
+
+    renderRoute('/blog/salon-website-development-booking-and-service-menus');
+    expect(
+      screen.getByRole('heading', {
+        level: 1,
+        name: /Salon Website Development: Turning Instagram & Search Visitors into Bookings/i,
+      }),
+    ).toBeInTheDocument();
+
+    renderRoute('/industries/bakeries');
+    expect(
+      screen.getByRole('heading', { name: /Websites for Bakeries & Artisan Bakehouses/i }),
+    ).toBeInTheDocument();
+
+    const jsonLd = document.getElementById('vs-webtech-jsonld');
+    expect(jsonLd).not.toBeNull();
+    expect(jsonLd?.textContent).toContain('FAQPage');
+    expect(jsonLd?.textContent).toContain('BreadcrumbList');
   });
 
   it('navigates from Pricing CTA to Contact page with chosen package pre-selected', () => {

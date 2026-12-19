@@ -8,6 +8,7 @@ import { WhatsAppAction } from '@/components/ui/WhatsAppAction';
 import { siteConfig } from '@/config/site';
 import { PRICING_TIERS } from '@/data/pricing';
 import { ALL_CATALOG_SERVICES } from '@/data/servicesCatalog';
+import { buildBreadcrumbSchema, buildOrganizationSchema } from '@/lib/schema';
 
 export function ContactPage() {
   const [searchParams] = useSearchParams();
@@ -45,12 +46,21 @@ export function ContactPage() {
         ? `Interested in ${initialService}${initialServiceCategory ? ` (${initialServiceCategory})` : ''}. Please share a quote and next steps.`
         : '');
 
+  const contactSchema = [
+    buildOrganizationSchema(),
+    buildBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Contact', path: '/contact' },
+    ]),
+  ];
+
   return (
     <PageTransition>
       <Seo
-        title="Contact VS WebTech — Get a Free Quote"
-        description="Start your digital project with VS WebTech. Select a package or service, submit our validated inquiry form, or connect directly via WhatsApp."
+        title="Contact VS WebTech — Get a Free Website Quote in Delhi, India"
+        description="Start your digital project with VS WebTech in Delhi, India. Select a package or service, submit our validated inquiry form, or connect directly via WhatsApp."
         canonicalPath="/contact"
+        structuredData={contactSchema}
       />
 
       <section className="relative overflow-hidden border-b border-white/10 bg-[#080D0B] py-14 text-[#F5F7F5] sm:py-20">

@@ -11,6 +11,7 @@ import { PageTransition } from '@/components/ui/MotionPrimitives';
 import { WhatsAppAction } from '@/components/ui/WhatsAppAction';
 import { getIndustryBySlug } from '@/data/industries';
 import { getProjectBySlug } from '@/data/projects';
+import { buildBreadcrumbSchema, buildFaqSchema, buildOrganizationSchema } from '@/lib/schema';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { buildWhatsAppMessage } from '@/utils/whatsapp';
 
@@ -25,12 +26,33 @@ export function IndustryDetailPage() {
   const demoProject = getProjectBySlug(industry.demoProjectSlug);
   const whatsappMsg = buildWhatsAppMessage({ industry: industry.name });
 
+  const industrySchema = [
+    buildBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Industries', path: '/industries' },
+      { name: industry.name, path: `/industries/${industry.slug}` },
+    ]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: `${industry.name} Website Design & Development`,
+      description: industry.heroSummary,
+      provider: buildOrganizationSchema(),
+      areaServed: [
+        { '@type': 'City', name: 'Delhi' },
+        { '@type': 'Country', name: 'India' },
+      ],
+    },
+    ...(industry.faqs.length > 0 ? [buildFaqSchema(industry.faqs)] : []),
+  ];
+
   return (
     <PageTransition>
       <Seo
-        title={`${industry.name} Websites — VS WebTech`}
+        title={`${industry.name} Websites in Delhi, India — VS WebTech`}
         description={industry.heroSummary}
         canonicalPath={`/industries/${industry.slug}`}
+        structuredData={industrySchema}
       />
 
       <section className="bg-[#080D0B] border-b border-white/10 py-14 text-[#FFFFFF] sm:py-20">

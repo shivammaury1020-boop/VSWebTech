@@ -18,7 +18,7 @@ export const siteConfig = {
     heroLabel: 'WEB DEVELOPMENT & DIGITAL AGENCY',
     heroSupportingCopy:
       'We design and develop modern, high-performing websites that help businesses grow, attract more customers, and build a stronger digital presence.',
-    siteUrl: cleanEnv(env.VITE_SITE_URL) || 'https://vswebtech.example.com',
+    siteUrl: cleanEnv(env.VITE_SITE_URL) || 'https://vs-web-tech.vercel.app',
   },
   announcement: {
     text: 'FOR MODERN WEBSITE DESIGN,',
@@ -37,7 +37,7 @@ export const siteConfig = {
     whatsappDefaultMessage:
       cleanEnv(env.VITE_WHATSAPP_DEFAULT_MESSAGE) ||
       'Hello VS WebTech, I visited your website and would like to discuss a project for my business. Please share more details.',
-    city: cleanEnv(env.VITE_BUSINESS_CITY),
+    city: cleanEnv(env.VITE_BUSINESS_CITY) || 'Delhi',
     country: cleanEnv(env.VITE_BUSINESS_COUNTRY) || 'India',
   },
   founder: {
@@ -59,7 +59,9 @@ export const siteConfig = {
   },
   analytics: {
     ga4MeasurementId: cleanEnv(env.VITE_GA4_MEASUREMENT_ID),
+    gtmContainerId: cleanEnv(env.VITE_GTM_CONTAINER_ID),
     gscVerificationToken: cleanEnv(env.VITE_GSC_VERIFICATION_TOKEN),
+    bingVerificationToken: cleanEnv(env.VITE_BING_VERIFICATION_TOKEN),
   },
   // Add verified agency metrics only when real, auditable values are approved.
   verifiedStats: [] as VerifiedStatItem[],
@@ -70,6 +72,7 @@ export const NAV_LINKS = [
   { label: 'Services', to: '/services' },
   { label: 'Portfolio', to: '/portfolio' },
   { label: 'Industries', to: '/industries' },
+  { label: 'Blog', to: '/blog' },
   { label: 'About', to: '/about' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Contact', to: '/contact' },

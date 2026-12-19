@@ -90,6 +90,14 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5">
               <li>
                 <Link
+                  to="/blog"
+                  className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
+                >
+                  Blog &amp; Insights
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/#faq"
                   className="text-sm text-[#9CA3AF] transition-colors hover:text-[#B7FF45]"
                 >
@@ -182,7 +190,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-[#6B7280] sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-[#9CA3AF] sm:flex-row sm:items-center">
           <p>
             &copy; {currentYear} {siteConfig.brand.name}. All rights reserved.
           </p>

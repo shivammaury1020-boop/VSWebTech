@@ -13,8 +13,8 @@ export function FloatingWhatsApp() {
         <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
           <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#B8F36A]" />
         </span>
-        <MessageCircle className="h-4 w-4 text-[#B8F36A]" aria-hidden="true" />
-        <span className="hidden text-xs font-semibold sm:inline">WhatsApp</span>
+        <MessageCircle className="h-4 w-4 text-[#B7FF45]" aria-hidden="true" />
+        <span className="sr-only sm:not-sr-only sm:text-xs sm:font-semibold">WhatsApp</span>
       </WhatsAppAction>
     </div>
   );
